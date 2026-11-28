@@ -1,0 +1,8 @@
+S: 0.7 smooth (point-circles): sigma8 = 0.829; chi2 = 6.03 / 5, probability 0.303 -> PASS
+   f today = 0.510; model f*sigma8: z=0.15: 0.457 (data 0.53±0.16), z=0.38: 0.479 (data 0.5±0.047), z=0.51: 0.479 (data 0.455±0.039), z=0.7: 0.469 (data 0.448±0.043), z=0.85: 0.456 (data 0.315±0.095), z=1.48: 0.387 (data 0.462±0.045)
+   comparison without the quasar point (z = 1.48): chi2 = 2.75 / 4, probability 0.601
+
+C: 0.7 clusters (pre-matter): sigma8 = 0.780; chi2 = 9.82 / 5, probability 0.0805 -> PASS
+   f today = 0.765; model f*sigma8: z=0.15: 0.562 (data 0.53±0.16), z=0.38: 0.514 (data 0.5±0.047), z=0.51: 0.488 (data 0.455±0.039), z=0.7: 0.452 (data 0.448±0.043), z=0.85: 0.427 (data 0.315±0.095), z=1.48: 0.338 (data 0.462±0.045)
+   comparison without the quasar point (z = 1.48): chi2 = 1.19 / 4, probability 0.879
+
