@@ -1,0 +1,13 @@
+MAIN  h = 0.687, Ob h2 = 0.02166, f_d = 0.84, halo 50, F = 0.32, chi_new = 1: 107 FRBs; best Omega_new = 0.0025; 95% upper limit = 0.0068; host mu = 4.52 (median 92), sigma = 1.23; Omega_new = 0.70: d(-2lnL) = +131277
+   criterion (upper limit < 0.35): PASS
+
+comparison (not counted):
+h = 0.7354: 107 FRBs; best Omega_new = 0.0050; 95% upper limit = 0.0090; host mu = 4.53 (median 93), sigma = 1.24; Omega_new = 0.70: d(-2lnL) = +133144
+Ob h2 = 0.02235: 107 FRBs; best Omega_new = 0.0000; 95% upper limit = 0.0054; host mu = 4.57 (median 96), sigma = 1.20; Omega_new = 0.70: d(-2lnL) = +131325
+f_d = 0.70: 107 FRBs; best Omega_new = 0.0100; 95% upper limit = 0.0141; host mu = 4.53 (median 93), sigma = 1.26; Omega_new = 0.70: d(-2lnL) = +130992
+f_d = 0.90: 107 FRBs; best Omega_new = 0.0000; 95% upper limit = 0.0036; host mu = 4.49 (median 89), sigma = 1.24; Omega_new = 0.70: d(-2lnL) = +131351
+halo 30: 107 FRBs; best Omega_new = 0.0125; 95% upper limit = 0.0191; host mu = 4.56 (median 95), sigma = 1.04; Omega_new = 0.70: d(-2lnL) = +129311
+halo 80: 107 FRBs; best Omega_new = 0.0000; 95% upper limit = 0.0000; host mu = 3.74 (median 42), sigma = 2.12; Omega_new = 0.70: d(-2lnL) = +127746
+F = 0.2: 107 FRBs; best Omega_new = 0.0000; 95% upper limit = 0.0018; host mu = 4.57 (median 97), sigma = 1.26; Omega_new = 0.70: d(-2lnL) = +134882
+F = 0.5: 107 FRBs; best Omega_new = 0.0075; 95% upper limit = 0.0126; host mu = 4.35 (median 78), sigma = 1.27; Omega_new = 0.70: d(-2lnL) = +126427
+chi_new = 0.875: 107 FRBs; best Omega_new = 0.0025; 95% upper limit = 0.0078; host mu = 4.54 (median 93), sigma = 1.22; Omega_new = 0.70: d(-2lnL) = +126848
