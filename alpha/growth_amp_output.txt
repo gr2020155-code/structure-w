@@ -1,0 +1,6 @@
+CAMB (R-141 best fit): sigma8(S) = 0.8157; D_C(1)/D_S(1) = 1.1373 -> sigma8(C) = 0.9277
+
+S: 0.7 smooth (point-circles): sigma8 = 0.816; chi2 = 6.15 / 6 (no free numbers), probability 0.406 -> PASS
+   z=0.15: 0.449 (data 0.53±0.16), z=0.38: 0.471 (data 0.5±0.047), z=0.51: 0.471 (data 0.455±0.039), z=0.7: 0.462 (data 0.448±0.043), z=0.85: 0.449 (data 0.315±0.095), z=1.48: 0.381 (data 0.462±0.045)
+C: 0.7 clusters (pre-matter): sigma8 = 0.928; chi2 = 26.78 / 6 (no free numbers), probability 0.000159 -> FAIL
+   z=0.15: 0.668 (data 0.53±0.16), z=0.38: 0.611 (data 0.5±0.047), z=0.51: 0.580 (data 0.455±0.039), z=0.7: 0.538 (data 0.448±0.043), z=0.85: 0.507 (data 0.315±0.095), z=1.48: 0.402 (data 0.462±0.045)
