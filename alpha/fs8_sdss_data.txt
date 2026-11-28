@@ -1,0 +1,9 @@
+# Growth of structure f*sigma8(z), RSD-only, SDSS (MGS, BOSS, eBOSS LRG, ELG, QSO)
+# Alam et al. 2021, PRD 103, 083533, arXiv:2007.08991, Table III ("RSD-Only Measurements"); transcribed 29.11.2026
+# z_eff, fsigma8, error
+0.15,0.53,0.16
+0.38,0.500,0.047
+0.51,0.455,0.039
+0.70,0.448,0.043
+0.85,0.315,0.095
+1.48,0.462,0.045
