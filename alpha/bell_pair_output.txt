@@ -1,0 +1,6 @@
+Data (D-100): S = 2.73 ± 0.02, visibility V = 0.97 (error taken ±0.01 by the rules)
+
+P1: separate fields: E(0,22.5) = -0.3536; S (V = 1) = 1.4142; S (V = 0.97) = 1.3718; data - branch = +55.4 sigma -> FAIL
+P2: one common field (A-45): E(0,22.5) = -0.7071; S (V = 1) = 2.8284; S (V = 0.97) = 2.7436; data - branch = -0.4 sigma -> PASS
+
+for reference: 2*sqrt(2) = 2.8284 ; local bound (CHSH) = 2
