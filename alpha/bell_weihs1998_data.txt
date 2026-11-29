@@ -1,0 +1,7 @@
+# Д-100. G. Weihs, T. Jennewein, C. Simon, H. Weinfurter, A. Zeilinger, Phys. Rev. Lett. 81, 5039 (1998), arXiv:quant-ph/9810080 (HTML, read 30.11.2026).
+# Polarization-entangled photon pairs, space-like separated stations, fast random analyzer settings.
+# CHSH S at Alice 0 and 45 deg, Bob 22.5 and 67.5 deg: "typical observed value S = 2.73 +- 0.02 for 14700 coincidence events in 10 s" (statistical error only).
+# Visibility of the perfect correlations (alpha - beta = 0 or 90 deg): "about 97%" (from the measured polarization contrast; no error given).
+S,2.73,0.02
+V,0.97
+angles_deg,0,45,22.5,67.5
