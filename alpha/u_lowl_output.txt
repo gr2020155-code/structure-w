@@ -1,0 +1,24 @@
+c/H0 = 4365.7 Mpc; D* = 13962 Mpc = 45.5 Gly
+
+without breaking U: chi2 = 18.85 / 28, probability 0.903 -> PASS; exact cosmic-variance chi2_eff = 25.37
+   model D_l: 2: 1016 (data 226), 3: 958 (data 937), 4: 904 (data 692), 5: 864 (data 1502), 6: 837 (data 558), 7: 819 (data 1153), 8: 809 (data 616), 9: 804 (data 698), 10: 803 (data 804), 11: 805 (data 870), 12: 810 (data 764), 13: 816 (data 599), 14: 824 (data 808), 15: 832 (data 1022), 16: 842 (data 621), 17: 853 (data 1035), 18: 864 (data 675), 19: 877 (data 952), 20: 890 (data 660), 21: 904 (data 602), 22: 918 (data 605), 23: 932 (data 749), 24: 946 (data 850), 25: 961 (data 814), 26: 976 (data 824), 27: 992 (data 1004), 28: 1007 (data 1150), 29: 1023 (data 980)
+
+MAIN: size of the whole from B (no free numbers)
+   W1 (L = 1.193 c/H0 = 17.0 Gly = 0.373 D*), law 1: chi2 = 134.8 / 28, probability 6.2e-16 -> FAIL; d(chi2) vs no-break +116.0; D_2..5 = 71, 84, 91, 98
+   W1 (L = 1.193 c/H0 = 17.0 Gly = 0.373 D*), law 2: chi2 = 86.2 / 28, probability 7.69e-08 -> FAIL; d(chi2) vs no-break +67.4; D_2..5 = 105, 121, 128, 136
+   W1 (L = 1.193 c/H0 = 17.0 Gly = 0.373 D*), law 3: chi2 = 73.3 / 28, probability 6.37e-06 -> FAIL; d(chi2) vs no-break +54.4; D_2..5 = 124, 140, 146, 155
+   W1 (L = 1.193 c/H0 = 17.0 Gly = 0.373 D*), law cut: chi2 = 55.9 / 28, probability 0.00131 -> undecided; d(chi2) vs no-break +37.1; D_2..5 = 183, 184, 183, 214
+   W2 (L = 0.597 c/H0 = 8.5 Gly = 0.187 D*), law 1: chi2 = 274.2 / 28, probability 3.14e-42 -> FAIL; d(chi2) vs no-break +255.3; D_2..5 = 20, 27, 33, 39
+   W2 (L = 0.597 c/H0 = 8.5 Gly = 0.187 D*), law 2: chi2 = 215.9 / 28, probability 6.6e-31 -> FAIL; d(chi2) vs no-break +197.0; D_2..5 = 30, 40, 49, 58
+   W2 (L = 0.597 c/H0 = 8.5 Gly = 0.187 D*), law 3: chi2 = 189.8 / 28, probability 5.82e-26 -> FAIL; d(chi2) vs no-break +170.9; D_2..5 = 36, 48, 59, 68
+   W2 (L = 0.597 c/H0 = 8.5 Gly = 0.187 D*), law cut: chi2 = 129.1 / 28, probability 6.19e-15 -> FAIL; d(chi2) vs no-break +110.3; D_2..5 = 57, 76, 95, 104
+
+comparison (not counted): scan of L/D*; reading by data, to be explained from positions
+   law 1: 0.4: +104.6; 0.6: +52.7; 0.8: +29.1; 1.0: +16.7; 1.25: +8.3; 1.5: +3.7; 2.0: -0.6; 2.5: -2.2; 3.0: -2.8; 4.0: -3.0; 5.0: -2.8; 7.0: -2.3; 10.0: -1.8; 15.0: -1.3; 20.0: -1.0; 40.0: -0.5
+      best L = 4.0 D* = 182 Gly: d(chi2) = -2.98, exact CV d = -1.54; repeat limit (cubic torus) 1.94 D* -> allowed
+   law 2: 0.4: +59.3; 0.6: +25.6; 0.8: +11.7; 1.0: +5.3; 1.25: +1.7; 1.5: -0.0; 2.0: -1.4; 2.5: -1.7; 3.0: -1.6; 4.0: -1.2; 5.0: -0.9; 7.0: -0.5; 10.0: -0.3; 15.0: -0.1; 20.0: -0.1; 40.0: -0.0
+      best L = 2.5 D* = 114 Gly: d(chi2) = -1.65, exact CV d = -1.16; repeat limit (cubic torus) 1.94 D* -> allowed
+   law 3: 0.4: +48.0; 0.6: +20.4; 0.8: +8.8; 1.0: +3.9; 1.25: +1.3; 1.5: -0.3; 2.0: -1.3; 2.5: -1.4; 3.0: -1.2; 4.0: -0.8; 5.0: -0.5; 7.0: -0.2; 10.0: -0.1; 15.0: -0.0; 20.0: -0.0; 40.0: -0.0
+      best L = 2.5 D* = 114 Gly: d(chi2) = -1.43, exact CV d = -1.30; repeat limit (cubic torus) 1.94 D* -> allowed
+   law cut: 0.4: +29.0; 0.6: +10.7; 0.8: +3.9; 1.0: +1.4; 1.25: -0.6; 1.5: -1.5; 2.0: -1.4; 2.5: -1.0; 3.0: -0.6; 4.0: -0.3; 5.0: -0.1; 7.0: -0.0; 10.0: -0.0; 15.0: -0.0; 20.0: -0.0; 40.0: -0.0
+      best L = 1.5 D* = 68 Gly: d(chi2) = -1.49, exact CV d = -1.76; repeat limit (cubic torus) 1.94 D* -> excluded by D-94

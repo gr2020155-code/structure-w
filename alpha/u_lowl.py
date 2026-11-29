@@ -21,10 +21,10 @@ def model(eps=None):
     if eps is None:
         p.InitPower.set_params(As=AS, ns=NS)
     else:
-        def P(k):
-            k = np.asarray(k, dtype=float)
-            return AS * (k / 0.05) ** (NS - 1) * np.maximum(1 - eps(k), 1e-12)
-        p.set_initial_power_function(P, N_min=3000, rtol=1e-6)
+        # fixed fine table (CAMB's adaptive set_initial_power_function failed on the sharp cut in the first run, 30.11;
+        # technical change only, the rules are unchanged)
+        k = np.logspace(-6, 2, 20000)
+        p.set_initial_power_table(k, AS * (k / 0.05) ** (NS - 1) * np.maximum(1 - eps(k), 1e-12))
     D = camb.get_results(p).get_cmb_power_spectra(p, CMB_unit='muK')['total'][:, 0]
     return D[ell.astype(int)]
 
