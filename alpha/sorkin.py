@@ -84,4 +84,8 @@ for p in (1.0, 1.5, 1.9, 1.99, 1.999, 2.0, 2.001, 2.01, 2.1):
     M = model(p, sg); k3 = kappa3(M)
     print(f'   p = {p}: sigma = {sg:.3f} rad, predicted <kappa_3> = {k3:+.2e}  (laser corrected {k_cl:+.1e} ± {e_cl:.1e}: '
           f'{(k3 - k_cl) / e_cl:+.1f} sigma)')
-print(f'   pair gain bound (equal shares, aligned phases, R <= 2^(p-1)): p >= {1 + np.log2(Rmin[0]):.3f}')
+# R <= 2^(p-1) must hold for every pair, so the bound comes from the LARGEST R
+# (first run, 30.11, used the smallest R by mistake and printed p >= 1.750)
+Rmax = max(Rs)
+print(f'   pair gain bound (R <= 2^(p-1) for every pair; largest R = {Rmax[0]:.3f} ± {Rmax[1]:.3f}): '
+      f'p >= {1 + np.log2(Rmax[0]):.4f} (2 sigma: {1 + np.log2(Rmax[0] - 2 * Rmax[1]):.4f})')
