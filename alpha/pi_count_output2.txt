@@ -1,0 +1,37 @@
+  Д (контроль) seed 1: edge d = 243
+  Д (контроль) seed 2: edge d = 234
+  Д (контроль) seed 3: edge d = 239
+  Д (контроль) seed 4: edge d = 239
+  Д (контроль) seed 5: edge d = 238
+== Д (контроль)
+  R=  1 w0  : pi = 3.5000  (min 3.0000, max 4.0000, n 5/5)
+  R=  5 main: pi = 3.1938  (min 2.8658, max 3.4632, n 5/5)
+  R=  5 w3  : pi = 3.1938  (min 2.8658, max 3.4632, n 5/5)
+  R= 25 main: pi = 3.3453  (min 3.2860, max 3.4199, n 5/5)
+  R= 25 w3  : pi = 3.3453  (min 3.2860, max 3.4199, n 5/5)
+  R= 50 main: pi = 3.2442  (min 3.1955, max 3.2911, n 5/5)
+  R= 50 w3  : pi = 3.3854  (min 3.3415, max 3.4092, n 5/5)
+  R=100 main: pi = 3.1953  (min 3.1276, max 3.2284, n 5/5)
+  R=100 w3  : pi = 3.4464  (min 3.3329, max 3.4982, n 5/5)
+  R=200 main: pi = 3.1655  (min 3.1301, max 3.2040, n 5/5)
+  R=200 w3  : pi = 3.5306  (min 3.4986, max 3.5605, n 5/5)
+  N(200)/N(100) = 4.065; roundness max/min at R=100: 1.083; 185 s
+== D, R=1, 2000 centres: mean neighbors k = 5.983 (k/2 = 2.991); shortest chain pi = 2.975 (n 2000); share with shortcut: 0.031
+== EXTRA w = R/5 (added after the main run)
+  ШП seed 1: edge d = 253
+  ШП seed 2: edge d = 252
+  ШП seed 3: edge d = 249
+  ШП seed 4: edge d = 251
+  ШП seed 5: edge d = 250
+== ШП
+  R= 25 w/5 : pi = 3.1645  (min 3.0912, max 3.2624, n 5/5)
+  R= 50 w/5 : pi = 3.1439  (min 3.0873, max 3.2160, n 5/5)
+  R=100 w/5 : pi = 3.1715  (min 3.1316, max 3.2130, n 5/5)
+  R=200 w/5 : pi = 3.1437  (min 3.1092, max 3.1648, n 5/5)
+  N(200)/N(100) = 4.083; roundness max/min at R=100: 1.075; 397 s
+  Д (контроль) seed 1: edge d = 243
+Traceback (most recent call last):
+  File "C:\Users\uzer\Desktop\Новая папка\alpha\pi_count.py", line 128, in <module>
+    assert R + w < edge or R + w <= 2, (name, R, w, edge)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('Д (контроль)', 200, 40, 234)

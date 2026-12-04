@@ -1,0 +1,83 @@
+  K4 seed 0: edge d = 229
+== K4
+  R=  1 w0  : no chain
+  R=  5 main: pi = 3.0534  (min 3.0534, max 3.0534, n 1/1)
+  R=  5 w3  : pi = 3.0534  (min 3.0534, max 3.0534, n 1/1)
+  R= 25 main: pi = 3.7793  (min 3.7793, max 3.7793, n 1/1)
+  R= 25 w3  : pi = 3.7793  (min 3.7793, max 3.7793, n 1/1)
+  R= 50 main: pi = 3.8157  (min 3.8157, max 3.8157, n 1/1)
+  R= 50 w3  : pi = 3.8967  (min 3.8967, max 3.8967, n 1/1)
+  R=100 main: pi = 3.9170  (min 3.9170, max 3.9170, n 1/1)
+  R=100 w3  : pi = 3.9442  (min 3.9442, max 3.9442, n 1/1)
+  R=200 main: pi = 3.8521  (min 3.8521, max 3.8521, n 1/1)
+  R=200 w3  : pi = 3.9749  (min 3.9749, max 3.9749, n 1/1)
+  N(200)/N(100) = 3.980; roundness max/min at R=100: 1.264; 4 s
+  K8 seed 0: edge d = 229
+== K8
+  R=  1 w0  : pi = 2.0000  (min 2.0000, max 2.0000, n 1/1)
+  R=  5 main: pi = 3.3061  (min 3.3061, max 3.3061, n 1/1)
+  R=  5 w3  : pi = 3.3061  (min 3.3061, max 3.3061, n 1/1)
+  R= 25 main: pi = 3.7384  (min 3.7384, max 3.7384, n 1/1)
+  R= 25 w3  : pi = 3.7384  (min 3.7384, max 3.7384, n 1/1)
+  R= 50 main: pi = 3.7802  (min 3.7802, max 3.7802, n 1/1)
+  R= 50 w3  : pi = 3.8545  (min 3.8545, max 3.8545, n 1/1)
+  R=100 main: pi = 3.8038  (min 3.8038, max 3.8038, n 1/1)
+  R=100 w3  : pi = 3.9233  (min 3.9233, max 3.9233, n 1/1)
+  R=200 main: pi = 3.8122  (min 3.8122, max 3.8122, n 1/1)
+  R=200 w3  : pi = 3.9607  (min 3.9607, max 3.9607, n 1/1)
+  N(200)/N(100) = 3.980; roundness max/min at R=100: 1.264; 7 s
+  Ш (hex) seed 0: edge d = 249
+== Ш (hex)
+  R=  1 w0  : pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  R=  5 main: pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  R=  5 w3  : pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  R= 25 main: pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  R= 25 w3  : pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  R= 50 main: pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  R= 50 w3  : pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  R=100 main: pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  R=100 w3  : pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  R=200 main: pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  R=200 w3  : pi = 3.0000  (min 3.0000, max 3.0000, n 1/1)
+  N(200)/N(100) = 3.980; roundness max/min at R=100: 1.078; 7 s
+  КД seed 1: edge d = 289
+  КД seed 2: edge d = 289
+  КД seed 3: edge d = 289
+  КД seed 4: edge d = 289
+  КД seed 5: edge d = 289
+== КД
+  R=  1 w0  : pi = 2.8000  (min 2.0000, max 3.5000, n 5/5)
+  R=  5 main: pi = 3.0232  (min 2.9595, max 3.1842, n 5/5)
+  R=  5 w3  : pi = 3.0232  (min 2.9595, max 3.1842, n 5/5)
+  R= 25 main: pi = 3.2933  (min 3.2636, max 3.3345, n 5/5)
+  R= 25 w3  : pi = 3.2933  (min 3.2636, max 3.3345, n 5/5)
+  R= 50 main: pi = 3.3222  (min 3.2773, max 3.3801, n 5/5)
+  R= 50 w3  : pi = 3.3444  (min 3.3012, max 3.3981, n 5/5)
+  R=100 main: pi = 3.3533  (min 3.3394, max 3.3693, n 5/5)
+  R=100 w3  : pi = 3.3941  (min 3.3852, max 3.4014, n 5/5)
+  R=200 main: pi = 3.3709  (min 3.3498, max 3.3862, n 5/5)
+  R=200 w3  : pi = 3.4267  (min 3.4108, max 3.4414, n 5/5)
+  N(200)/N(100) = 4.009; roundness max/min at R=100: 1.164; 81 s
+  ШП seed 1: edge d = 253
+  ШП seed 2: edge d = 252
+  ШП seed 3: edge d = 249
+  ШП seed 4: edge d = 251
+  ШП seed 5: edge d = 250
+== ШП
+  R=  1 w0  : pi = 3.2000  (min 2.5000, max 4.0000, n 5/5)
+  R=  5 main: pi = 3.2478  (min 2.8810, max 3.4571, n 5/5)
+  R=  5 w3  : pi = 3.2478  (min 2.8810, max 3.4571, n 5/5)
+  R= 25 main: pi = 3.2576  (min 3.1420, max 3.3310, n 5/5)
+  R= 25 w3  : pi = 3.2576  (min 3.1420, max 3.3310, n 5/5)
+  R= 50 main: pi = 3.2335  (min 3.1987, max 3.2988, n 5/5)
+  R= 50 w3  : pi = 3.3370  (min 3.2936, max 3.3704, n 5/5)
+  R=100 main: pi = 3.1753  (min 3.1443, max 3.2130, n 5/5)
+  R=100 w3  : pi = 3.3822  (min 3.3661, max 3.4056, n 5/5)
+  R=200 main: pi = 3.1439  (min 3.1092, max 3.1648, n 5/5)
+  R=200 w3  : pi = 3.4270  (min 3.3838, max 3.4792, n 5/5)
+  N(200)/N(100) = 4.083; roundness max/min at R=100: 1.075; 169 s
+Traceback (most recent call last):
+  File "C:\Users\uzer\Desktop\Новая папка\alpha\pi_count.py", line 122, in <module>
+    assert R + w < edge or R + w <= 2, (name, R, w, edge)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('Д (контроль)', 200, 20, 184)
