@@ -1,0 +1,5 @@
+A n>=1         d = +0.5772  shift +0.980 | old step 138.260 (+9.4 sigma) | branch v 139.235 (+16.9 sigma)
+B first half   d = +0.0772  shift +0.131 | old step 137.411 (+2.9 sigma) | branch v 138.386 (+10.4 sigma)
+C n+1/2        d = -0.0365  shift -0.062 | old step 137.218 (+1.4 sigma) | branch v 138.193 (+8.9 sigma)
+D n>=2         d = -0.4228  shift -0.718 | old step 136.562 (-3.6 sigma) | branch v 137.537 (+3.9 sigma)
+E n-1/2        d = +1.9635  shift +3.333 | old step 140.613 (+27.5 sigma) | branch v 141.588 (+35.0 sigma)
