@@ -1,0 +1,18 @@
+== P1: all adjacencies equal (random edge flips on a torus)
+  flips/edge 0, N=2500: done 0.00, mean steps 19.44, 0 s
+  flips/edge 0, N=10000: done 0.00, mean steps 38.89, 0 s
+  flips/edge 0, N=40000: done 0.00, mean steps 77.78, 1 s
+  flips/edge 0: e = 0.500  (local: 0.500, 0.500)
+  flips/edge 50, N=2500: done 1.00, mean steps 10.00, 4 s
+  flips/edge 50, N=10000: done 1.00, mean steps 13.43, 12 s
+  flips/edge 50, N=40000: done 1.00, mean steps 20.07, 96 s
+  flips/edge 50: e = 0.251  (local: 0.213, 0.290)
+== P2: shell shape at d = 200 (radius along line directions / radius between them) and innermost chains
+Traceback (most recent call last):
+  File "C:\Users\uzer\Desktop\Новая папка\alpha\neighbor_eights_extra.py", line 74, in <module>
+    want = rho(f[(f < 0.15) | (f > 0.85)]).mean() / rho(f[(f > 0.35) & (f < 0.65)]).mean()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uzer\Desktop\Новая папка\alpha\neighbor_eights_extra.py", line 72, in <lambda>
+    rho = lambda f: math.cos(a / 2) / math.cos((f % 1) * a - a / 2)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: only length-1 arrays can be converted to Python scalars

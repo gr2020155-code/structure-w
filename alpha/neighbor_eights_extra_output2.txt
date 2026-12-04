@@ -1,0 +1,14 @@
+== P1: all adjacencies equal (random edge flips on a torus)
+== P2: shell shape at d = 200 (radius along line directions / radius between them) and innermost chains
+  K=2: shape 1.2788 (predicted 1.2685);  innermost chain pi: R=100: 3.9801 (-0.50 % of 4.0000); R=200: 3.9900 (-0.25 % of 4.0000)
+  K=3: shape 1.1064 (predicted 1.1051);  innermost chain pi: R=100: 3.1871 (+6.24 % of 3.0000); R=200: 3.1044 (+3.48 % of 3.0000)
+  K=4: shape 1.0558 (predicted 1.0568);  innermost chain pi: R=100: 3.3313 (+0.53 % of 3.3137); R=200: 3.3016 (-0.37 % of 3.3137)
+  K=6: shape 1.0203 (predicted 1.0245);  innermost chain pi: R=100: 3.2807 (+2.03 % of 3.2154); R=200: 3.2058 (-0.30 % of 3.2154)
+  K=12: shape 1.0031 (predicted 1.0060);  innermost chain pi: R=100: 3.2433 (+2.65 % of 3.1597); R=200: 3.1831 (+0.74 % of 3.1597)
+  K=all: shape 0.9982 (predicted 1.0000);  innermost chain pi: R=100: 3.1671 (+0.81 % of 3.1416); R=200: 3.2057 (+2.04 % of 3.1416)
+== recheck of R-179 with innermost chains, w = R/10
+  squares 4        : R=50: 3.9604; R=100: 3.9801; R=200: 3.9900
+  hexagons         : R=50: 3.0000; R=100: 3.0000; R=200: 3.0000
+  random diagonals : R=50: 3.4067; R=100: 3.4273; R=200: 3.4405
+  flipped 20 %     : R=50: 3.2773; R=100: 3.2001; R=200: 3.1687
+  random cells     : R=50: 3.2765; R=100: 3.2241; R=200: 3.1824

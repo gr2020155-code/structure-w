@@ -1,0 +1,111 @@
+  K=2 seed 1: lines 1200, cells 283483, edge d = 275
+  K=2 seed 2: lines 1200, cells 282843, edge d = 265
+  K=2 seed 3: lines 1200, cells 285547, edge d = 272
+== K=2: predicted pi_K = 4.0000
+  R= 25 w=R/10 : pi = 3.7879  (-5.30 % of pi_K; n 3)
+  R= 25 w=R/5  : pi = 3.6801  (-8.00 % of pi_K; n 3)
+  R= 25 w=3    : pi = 3.7879  (-5.30 % of pi_K; n 3)
+  R= 50 w=R/10 : pi = 3.8170  (-4.57 % of pi_K; n 3)
+  R= 50 w=R/5  : pi = 3.6584  (-8.54 % of pi_K; n 3)
+  R= 50 w=3    : pi = 3.8875  (-2.81 % of pi_K; n 3)
+  R=100 w=R/10 : pi = 3.8248  (-4.38 % of pi_K; n 3)
+  R=100 w=R/5  : pi = 3.6793  (-8.02 % of pi_K; n 3)
+  R=100 w=3    : pi = 3.9417  (-1.46 % of pi_K; n 3)
+  R=200 w=R/10 : pi = 3.8098  (-4.75 % of pi_K; n 3)
+  R=200 w=R/5  : pi = 3.6512  (-8.72 % of pi_K; n 3)
+  R=200 w=3    : pi = 3.9704  (-0.74 % of pi_K; n 3)
+  25 s
+  K=3 seed 1: lines 1200, cells 327258, edge d = 315
+  K=3 seed 2: lines 1200, cells 326335, edge d = 304
+  K=3 seed 3: lines 1200, cells 329035, edge d = 302
+== K=3: predicted pi_K = 3.0000
+  R= 25 w=R/10 : pi = 3.2668  (+8.89 % of pi_K; n 3)
+  R= 25 w=R/5  : pi = 3.1849  (+6.16 % of pi_K; n 3)
+  R= 25 w=3    : pi = 3.2668  (+8.89 % of pi_K; n 3)
+  R= 50 w=R/10 : pi = 3.1748  (+5.83 % of pi_K; n 3)
+  R= 50 w=R/5  : pi = 3.1365  (+4.55 % of pi_K; n 3)
+  R= 50 w=3    : pi = 3.3238  (+10.79 % of pi_K; n 3)
+  R=100 w=R/10 : pi = 3.1322  (+4.41 % of pi_K; n 3)
+  R=100 w=R/5  : pi = 3.1116  (+3.72 % of pi_K; n 3)
+  R=100 w=3    : pi = 3.2999  (+10.00 % of pi_K; n 3)
+  R=200 w=R/10 : pi = 3.0635  (+2.12 % of pi_K; n 3)
+  R=200 w=R/5  : pi = 3.0577  (+1.92 % of pi_K; n 3)
+  R=200 w=3    : pi = 3.3536  (+11.79 % of pi_K; n 3)
+  26 s
+  K=4 seed 1: lines 1200, cells 342093, edge d = 313
+  K=4 seed 2: lines 1200, cells 341105, edge d = 319
+  K=4 seed 3: lines 1200, cells 344540, edge d = 332
+== K=4: predicted pi_K = 3.3137
+  R= 25 w=R/10 : pi = 3.2262  (-2.64 % of pi_K; n 3)
+  R= 25 w=R/5  : pi = 3.1608  (-4.61 % of pi_K; n 3)
+  R= 25 w=3    : pi = 3.2262  (-2.64 % of pi_K; n 3)
+  R= 50 w=R/10 : pi = 3.2115  (-3.08 % of pi_K; n 3)
+  R= 50 w=R/5  : pi = 3.1511  (-4.91 % of pi_K; n 3)
+  R= 50 w=3    : pi = 3.2682  (-1.37 % of pi_K; n 3)
+  R=100 w=R/10 : pi = 3.2496  (-1.94 % of pi_K; n 3)
+  R=100 w=R/5  : pi = 3.2169  (-2.92 % of pi_K; n 3)
+  R=100 w=3    : pi = 3.3359  (+0.67 % of pi_K; n 3)
+  R=200 w=R/10 : pi = 3.2084  (-3.18 % of pi_K; n 3)
+  R=200 w=R/5  : pi = 3.1980  (-3.49 % of pi_K; n 3)
+  R=200 w=3    : pi = 3.3317  (+0.54 % of pi_K; n 3)
+  25 s
+  K=6 seed 1: lines 1200, cells 352456, edge d = 333
+  K=6 seed 2: lines 1200, cells 351559, edge d = 326
+  K=6 seed 3: lines 1200, cells 355284, edge d = 333
+== K=6: predicted pi_K = 3.2154
+  R= 25 w=R/10 : pi = 3.3217  (+3.31 % of pi_K; n 3)
+  R= 25 w=R/5  : pi = 3.2487  (+1.04 % of pi_K; n 3)
+  R= 25 w=3    : pi = 3.3217  (+3.31 % of pi_K; n 3)
+  R= 50 w=R/10 : pi = 3.1614  (-1.68 % of pi_K; n 3)
+  R= 50 w=R/5  : pi = 3.1214  (-2.92 % of pi_K; n 3)
+  R= 50 w=3    : pi = 3.2183  (+0.09 % of pi_K; n 3)
+  R=100 w=R/10 : pi = 3.2206  (+0.16 % of pi_K; n 3)
+  R=100 w=R/5  : pi = 3.2136  (-0.06 % of pi_K; n 3)
+  R=100 w=3    : pi = 3.3230  (+3.35 % of pi_K; n 3)
+  R=200 w=R/10 : pi = 3.1576  (-1.80 % of pi_K; n 3)
+  R=200 w=R/5  : pi = 3.1576  (-1.80 % of pi_K; n 3)
+  R=200 w=3    : pi = 3.2509  (+1.11 % of pi_K; n 3)
+  27 s
+  K=12 seed 1: lines 1200, cells 358672, edge d = 332
+  K=12 seed 2: lines 1200, cells 357793, edge d = 320
+  K=12 seed 3: lines 1200, cells 361377, edge d = 321
+== K=12: predicted pi_K = 3.1597
+  R= 25 w=R/10 : pi = 3.2391  (+2.51 % of pi_K; n 3)
+  R= 25 w=R/5  : pi = 3.1903  (+0.97 % of pi_K; n 3)
+  R= 25 w=3    : pi = 3.2391  (+2.51 % of pi_K; n 3)
+  R= 50 w=R/10 : pi = 3.1608  (+0.04 % of pi_K; n 3)
+  R= 50 w=R/5  : pi = 3.1361  (-0.74 % of pi_K; n 3)
+  R= 50 w=3    : pi = 3.2175  (+1.83 % of pi_K; n 3)
+  R=100 w=R/10 : pi = 3.1864  (+0.85 % of pi_K; n 3)
+  R=100 w=R/5  : pi = 3.1735  (+0.44 % of pi_K; n 3)
+  R=100 w=3    : pi = 3.3016  (+4.49 % of pi_K; n 3)
+  R=200 w=R/10 : pi = 3.1444  (-0.48 % of pi_K; n 3)
+  R=200 w=R/5  : pi = 3.1439  (-0.50 % of pi_K; n 3)
+  R=200 w=3    : pi = 3.2810  (+3.84 % of pi_K; n 3)
+  28 s
+  K=0 seed 1: lines 1200, cells 361986, edge d = 334
+  K=0 seed 2: lines 1200, cells 352597, edge d = 331
+  K=0 seed 3: lines 1200, cells 342558, edge d = 321
+== K=all different: predicted pi_K = 3.1416
+  R= 25 w=R/10 : pi = 3.3334  (+6.11 % of pi_K; n 3)
+  R= 25 w=R/5  : pi = 3.2896  (+4.71 % of pi_K; n 3)
+  R= 25 w=3    : pi = 3.3334  (+6.11 % of pi_K; n 3)
+  R= 50 w=R/10 : pi = 3.2897  (+4.71 % of pi_K; n 3)
+  R= 50 w=R/5  : pi = 3.2730  (+4.18 % of pi_K; n 3)
+  R= 50 w=3    : pi = 3.3336  (+6.11 % of pi_K; n 3)
+  R=100 w=R/10 : pi = 3.1222  (-0.62 % of pi_K; n 3)
+  R=100 w=R/5  : pi = 3.1210  (-0.65 % of pi_K; n 3)
+  R=100 w=3    : pi = 3.2324  (+2.89 % of pi_K; n 3)
+  R=200 w=R/10 : pi = 3.1707  (+0.93 % of pi_K; n 3)
+  R=200 w=R/5  : pi = 3.1707  (+0.93 % of pi_K; n 3)
+  R=200 w=3    : pi = 3.2842  (+4.54 % of pi_K; n 3)
+  55 s
+== P1: all adjacencies equal (random edge flips on a torus)
+Traceback (most recent call last):
+  File "C:\Users\uzer\Desktop\Новая папка\alpha\neighbor_eights.py", line 94, in <module>
+    t = time.time(); adj, frac = torus(L, per, 7); md.append(meandist(adj, 1))
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\uzer\Desktop\Новая папка\alpha\neighbor_eights.py", line 83, in torus
+    return [list(s) for s in adj], done / need
+                                   ~~~~~^~~~~~
+ZeroDivisionError: division by zero
