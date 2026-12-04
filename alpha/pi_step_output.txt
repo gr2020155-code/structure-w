@@ -1,0 +1,44 @@
+slope per e-fold 1.6977; 1/q0^2 = 66.217
+p=1.0    S0 k=0  : step +0.972 rings +0.000 source   +0.000  1/alpha =  138.252 (   +9.4 sigma) FAIL
+p=1.0    S0 k=0.5: step +0.972 rings +0.000 source  -28.858  1/alpha =  109.394 ( -212.6 sigma) FAIL
+p=1.0    S0 k=1  : step +0.972 rings +0.000 source  -45.139  1/alpha =   93.112 ( -337.9 sigma) FAIL
+p=1.0    S0 k=2  : step +0.972 rings +0.000 source  -59.507  1/alpha =   78.744 ( -448.4 sigma) FAIL
+p=1.0    S1 k=0  : step +0.972 rings +1.818 source   +0.000  1/alpha =  140.070 (  +23.3 sigma) FAIL
+p=1.0    S1 k=0.5: step +0.972 rings +1.818 source  -28.858  1/alpha =  111.212 ( -198.6 sigma) FAIL
+p=1.0    S1 k=1  : step +0.972 rings +1.818 source  -45.139  1/alpha =   94.930 ( -323.9 sigma) FAIL
+p=1.0    S1 k=2  : step +0.972 rings +1.818 source  -59.507  1/alpha =   80.562 ( -434.4 sigma) FAIL
+p=2.0    S0 k=0  : step +0.383 rings +0.000 source   +0.000  1/alpha =  137.663 (   +4.8 sigma) FAIL
+p=2.0    S0 k=0.5: step +0.383 rings +0.000 source  -13.383  1/alpha =  124.280 (  -98.1 sigma) FAIL
+p=2.0    S0 k=1  : step +0.383 rings +0.000 source  -24.062  1/alpha =  113.602 ( -180.3 sigma) FAIL
+p=2.0    S0 k=2  : step +0.383 rings +0.000 source  -39.380  1/alpha =   98.283 ( -298.1 sigma) FAIL
+p=2.0    S1 k=0  : step +0.383 rings +0.485 source   +0.000  1/alpha =  138.148 (   +8.6 sigma) FAIL
+p=2.0    S1 k=0.5: step +0.383 rings +0.485 source  -13.383  1/alpha =  124.764 (  -94.4 sigma) FAIL
+p=2.0    S1 k=1  : step +0.383 rings +0.485 source  -24.062  1/alpha =  114.086 ( -176.5 sigma) FAIL
+p=2.0    S1 k=2  : step +0.383 rings +0.485 source  -39.380  1/alpha =   98.768 ( -294.4 sigma) FAIL
+p=2.3454 S0 k=0  : step +0.248 rings +0.000 source   +0.000  1/alpha =  137.528 (   +3.8 sigma) FAIL
+p=2.3454 S0 k=0.5: step +0.248 rings +0.000 source   -9.003  1/alpha =  128.525 (  -65.5 sigma) FAIL
+p=2.3454 S0 k=1  : step +0.248 rings +0.000 source  -16.782  1/alpha =  120.746 ( -125.3 sigma) FAIL
+p=2.3454 S0 k=2  : step +0.248 rings +0.000 source  -29.310  1/alpha =  108.218 ( -221.7 sigma) FAIL
+p=2.3454 S1 k=0  : step +0.248 rings +0.288 source   +0.000  1/alpha =  137.816 (   +6.0 sigma) FAIL
+p=2.3454 S1 k=0.5: step +0.248 rings +0.288 source   -9.003  1/alpha =  128.813 (  -63.3 sigma) FAIL
+p=2.3454 S1 k=1  : step +0.248 rings +0.288 source  -16.782  1/alpha =  121.035 ( -123.1 sigma) FAIL
+p=2.3454 S1 k=2  : step +0.248 rings +0.288 source  -29.310  1/alpha =  108.506 ( -219.5 sigma) FAIL
+p=3.0    S0 k=0  : step +0.039 rings +0.000 source   +0.000  1/alpha =  137.319 (   +2.2 sigma) FAIL
+p=3.0    S0 k=0.5: step +0.039 rings +0.000 source   -1.509  1/alpha =  135.810 (   -9.4 sigma) FAIL
+p=3.0    S0 k=1  : step +0.039 rings +0.000 source   -2.984  1/alpha =  134.335 (  -20.8 sigma) FAIL
+p=3.0    S0 k=2  : step +0.039 rings +0.000 source   -5.834  1/alpha =  131.485 (  -42.7 sigma) FAIL
+p=3.0    S1 k=0  : step +0.039 rings +0.040 source   +0.000  1/alpha =  137.359 (   +2.5 sigma) FAIL
+p=3.0    S1 k=0.5: step +0.039 rings +0.040 source   -1.509  1/alpha =  135.850 (   -9.1 sigma) FAIL
+p=3.0    S1 k=1  : step +0.039 rings +0.040 source   -2.984  1/alpha =  134.375 (  -20.5 sigma) FAIL
+p=3.0    S1 k=2  : step +0.039 rings +0.040 source   -5.834  1/alpha =  131.525 (  -42.4 sigma) FAIL
+passed: 0 of 32
+
+backward search (not counted): k needed for exact 137.036
+p=1.0    S0: k = 0.0162
+p=1.0    S1: k = 0.0410
+p=2.0    S0: k = 0.0211
+p=2.0    S1: k = 0.0375
+p=2.3454 S0: k = 0.0255
+p=2.3454 S1: k = 0.0406
+p=3.0    S0: k = 0.0929
+p=3.0    S1: k = 0.1061
