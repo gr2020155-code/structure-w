@@ -1,6 +1,6 @@
 # bbn_w8.py — удары по осям или по точкам (правила: bbn_w8_rules_2026-12-04.md, запись Р-174). Основа — bbn_w7.py, ветвь Н.
 # PRyMordial (коммит 725d8a8) в ../ext/PRyMordial, скачанные файлы не меняются.
-# Все ветви: python -P -E -X utf8 bbn_w7.py run_all ; одна: '<json>'
+# Все ветви: python -P -E -X utf8 bbn_w8.py run_all ; одна: '<json>'
 import sys, os, json, time, importlib.util, tempfile
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
