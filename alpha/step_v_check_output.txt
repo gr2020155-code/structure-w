@@ -1,0 +1,6 @@
+step 2pi      : a = 1.0155e-34 m; base chain (S3, parts) 1/alpha = 136.097
+step sqrt(4pi): a = 5.7295e-35 m; base chain (S3, parts) 1/alpha = 137.069
+shift of base chain +0.972 (kappa*8*ln(sqrt(pi)) = +0.972); tail change +0.0037
+full chain (V-360): 1/alpha = 138.255  vs 137.036: +1.219 (+9.4 sigma) -> FAIL
+full chain, no excess above 58 GeV: 1/alpha = 137.687  vs 137.036: +0.651 (+5.0 sigma) -> FAIL
+full chain, no excess above 40 GeV: 1/alpha = 137.672  vs 137.036: +0.636 (+4.9 sigma) -> FAIL
