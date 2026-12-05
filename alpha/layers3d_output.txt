@@ -1,0 +1,47 @@
+  3 (cubic)      n>=1: d = +0.151 (spread 0.000) | old step 137.537 (+3.9 sigma) fail | branch v 138.512 (+11.4 sigma) fail
+  3 (cubic)      n>=2: d = -0.516 (spread 0.000) | old step 136.405 (-4.9 sigma) fail | branch v 137.380 (+2.6 sigma) fail
+    K=4 seed 1 window 5..34: c = 0.8768, d = +0.456
+    K=4 seed 1 window 8..34: c = 0.8726, d = +0.479
+    K=4 seed 1 window 14..34: c = 0.8760, d = +0.458
+    K=4 seed 1: cells 607118, S(1..4) = [ 6.  19.  42.1 74.7], M(1..4) = [ 4.   8.3 12.8 17.2], S(34) = 5987, farthest 0.79
+    K=4 seed 2 window 5..34: c = 0.8932, d = +0.386
+    K=4 seed 2 window 8..34: c = 0.8820, d = +0.448
+    K=4 seed 2 window 14..34: c = 0.8242, d = +0.803
+    K=4 seed 2: cells 590304, S(1..4) = [ 6.  18.8 41.5 75. ], M(1..4) = [ 4.   8.3 12.7 17.3], S(34) = 5897, farthest 0.80
+    K=4 seed 3 window 5..34: c = 0.8859, d = +0.442
+    K=4 seed 3 window 8..34: c = 0.8794, d = +0.478
+    K=4 seed 3 window 14..34: c = 0.8806, d = +0.472
+    K=4 seed 3: cells 718578, S(1..4) = [ 6.  19.  40.8 72.8], M(1..4) = [ 4.   8.3 12.5 17. ], S(34) = 5683, farthest 0.75
+  4 directions   n>=1: d = +0.491 (spread 0.417) | old step 138.114 (+8.3 sigma) fail | branch v 139.089 (+15.8 sigma) fail
+  4 directions   n>=2: d = -0.271 (spread 0.355) | old step 136.819 (-1.7 sigma) PASS | branch v 137.794 (+5.8 sigma) fail
+  17 s
+    K=6 seed 1 window 5..34: c = 0.7993, d = +0.689
+    K=6 seed 1 window 8..34: c = 0.8214, d = +0.551
+    K=6 seed 1 window 14..34: c = 0.8423, d = +0.424
+    K=6 seed 1: cells 716608, S(1..4) = [ 6.  19.5 43.2 77.5], M(1..4) = [ 4.   8.5 12.9 17.6], S(34) = 6915, farthest 0.86
+    K=6 seed 2 window 5..34: c = 0.8140, d = +0.603
+    K=6 seed 2 window 8..34: c = 0.8277, d = +0.518
+    K=6 seed 2 window 14..34: c = 0.8128, d = +0.614
+    K=6 seed 2: cells 703668, S(1..4) = [ 6.  19.2 43.4 80.1], M(1..4) = [ 4.   8.4 13.1 18. ], S(34) = 6712, farthest 0.88
+    K=6 seed 3 window 5..34: c = 0.8012, d = +0.694
+    K=6 seed 3 window 8..34: c = 0.8074, d = +0.653
+    K=6 seed 3 window 14..34: c = 0.8286, d = +0.519
+    K=6 seed 3: cells 855040, S(1..4) = [ 6.  19.4 43.3 79. ], M(1..4) = [ 4.   8.5 13.1 17.8], S(34) = 6651, farthest 0.71
+  6 directions   n>=1: d = +0.585 (spread 0.270) | old step 138.273 (+9.5 sigma) fail | branch v 139.248 (+17.0 sigma) fail
+  6 directions   n>=2: d = -0.231 (spread 0.229) | old step 136.888 (-1.1 sigma) PASS | branch v 137.863 (+6.4 sigma) fail
+  19 s
+    K=0 seed 1 window 5..34: c = 0.7583, d = +0.799
+    K=0 seed 1 window 8..34: c = 0.7518, d = +0.844
+    K=0 seed 1 window 14..34: c = 0.7545, d = +0.823
+    K=0 seed 1: cells 897027, S(1..4) = [ 6.  19.7 44.  80.2], M(1..4) = [ 4.   8.6 13.2 17.8], S(34) = 7234, farthest 0.70
+    K=0 seed 2 window 5..34: c = 0.7918, d = +0.610
+    K=0 seed 2 window 8..34: c = 0.8162, d = +0.459
+    K=0 seed 2 window 14..34: c = 0.7917, d = +0.618
+    K=0 seed 2: cells 776308, S(1..4) = [ 6.  18.8 42.4 81.6], M(1..4) = [ 4.   8.3 12.9 18.3], S(34) = 7029, farthest 0.84
+    K=0 seed 3 window 5..34: c = 0.7516, d = +0.858
+    K=0 seed 3 window 8..34: c = 0.7658, d = +0.760
+    K=0 seed 3 window 14..34: c = 0.8243, d = +0.378
+    K=0 seed 3: cells 860853, S(1..4) = [ 6.  19.1 43.8 79.9], M(1..4) = [ 4.   8.4 13.1 17.8], S(34) = 7231, farthest 0.77
+  all directions n>=1: d = +0.683 (spread 0.480) | old step 138.440 (+10.8 sigma) fail | branch v 139.415 (+18.3 sigma) fail
+  all directions n>=2: d = -0.174 (spread 0.401) | old step 136.984 (-0.4 sigma) PASS | branch v 137.959 (+7.1 sigma) fail
+  22 s
