@@ -1,0 +1,4 @@
+farthest cell coordinate: 43.9 of half box 48.0
+window 5..24: c = 0.4906; d(n>=1) = +1.449 (1/alpha 139.740); d(n>=2) = +0.215 (1/alpha 137.645)
+window 8..24: c = 0.4894; d(n>=1) = +1.463 (1/alpha 139.764); d(n>=2) = +0.226 (1/alpha 137.664)
+window 12..24: c = 0.4864; d(n>=1) = +1.499 (1/alpha 139.825); d(n>=2) = +0.254 (1/alpha 137.712)

@@ -1,0 +1,13 @@
+farthest cell coordinate: 48.0 of half box 48.0
+S(1..6) = [ 15.24  69.09 181.64 362.87 617.89 950.26]
+M(1..6) = [ 9.22 22.78 38.64 56.21 74.67 93.75]
+S(n), n=10,20,30: [ 3077. 14174. 33630.]  M: [171.8 373.9 577.6]
+window 5..30: c = 0.4902; pooled d = +1.454; seeds mean +1.454 +- 0.020
+window 8..30: c = 0.4892; pooled d = +1.465; seeds mean +1.466 +- 0.022
+window 14..30: c = 0.4918; pooled d = +1.433; seeds mean +1.435 +- 0.030
+kappa (transitions per unit length): from S 0.6679, from M 0.6692; c = sigma*kappa/2 = 0.4869
+  with c fixed to that value, window 8..30: d = +1.492
+  with c fixed to that value, window 14..30: d = +1.493
+n>=1: d = +1.465  1/alpha = 139.768 (+21.0 sigma)  [if D/a is a length: d + ln kappa = +1.062, 1/alpha = 139.083]
+n>=2: d = +0.228  1/alpha = 137.667 (+4.9 sigma)  [if D/a is a length: d + ln kappa = -0.176, 1/alpha = 136.982]
+194 s
