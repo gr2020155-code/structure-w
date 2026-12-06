@@ -1,0 +1,5 @@
+square4      strict: configurations 18, components 1, shortest winding cycle 18; cycles by length (one direction): L=18: 16
+square4      loose : configurations 28, components 1, shortest winding cycle 10; cycles by length (one direction): L=10: 16, L=12: 85.3333, L=14: 75.4286
+triangular6  strict: configurations 44, components 1, shortest winding cycle 13; cycles by length (one direction): L=13: 2, L=14: 7.71429, L=15: 12.9333
+triangular6  loose : configurations 48, components 1, shortest winding cycle 13; cycles by length (one direction): L=13: 8, L=14: 35.7143, L=15: 80.6667
+1D: configurations on a line: electron left or right of the proton -> 2 components, no winding (by construction)
