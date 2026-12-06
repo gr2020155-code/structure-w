@@ -1,0 +1,9 @@
+neighborhood   dim  ends only   any proton point
+line1D         1D           2           2
+square4        2D          18          30
+square8        2D          90         122
+triangular6    2D          46          54
+cubic6         3D          50          90
+bcc8           3D          98         182
+fcc12          3D         234         318
+cubic26        3D        1226        1946

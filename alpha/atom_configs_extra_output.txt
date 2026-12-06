@@ -1,0 +1,6 @@
+added after the first run: dependence on the direction of the proton chain (king-move neighborhoods)
+square8 proton along (1, 0) : 86 86
+square8 proton along (1, 1) : 90 122
+cubic26 proton along (1, 0, 0) : 1202 1202
+cubic26 proton along (1, 1, 0) : 1222 1658
+cubic26 proton along (1, 1, 1) : 1226 1946
