@@ -1,0 +1,155 @@
+# The atom chain: levels, places and periods
+
+8 December 2026 · Theory: Hrachya Danielyan
+
+This file translates the matrix records from 6–8 December on the atom: the electron's spin, hydrogen levels, the places on a level, the fine structure, the magnetic factors, the periods of the table and the first attempts at many-electron atoms. It is a reading aid. The authoritative text is the Russian matrix [`system/matrix.json`](../system/matrix.json). If the two differ, the matrix is right. How to read IDs and statuses, and the data and fit rules: see [`particles_chain.md`](particles_chain.md).
+
+**One more rule (author, 8 December, A-157).** Deriving in W what official science has already derived is good: the explanations differ. Official science can be locally right, and this is proven; its theories fail at boundary states and in explanations. So when a W result repeats an official one (Bohr, Sommerfeld, Dirac, Landé, Madelung), this is a plus, not an objection. What must be checked is whether the W explanation stands on the postulates.
+
+**Words for W objects.**
+- *Loop*: the path of the electron in the atom between two acts it shares with the proton.
+- *Transition*: the unit after which the atom is in the same state again. It carries one shared act.
+- *Lagging cycles*: how many cycles the atom falls behind the global figure-eight in one transition (V-213, V-503).
+- *Closure number L*: the integer that closes a turning loop by direction. It includes the electron's own half-turn.
+- *Own moment ℓ*: the moment of the loop itself, which sets its shape: how close it comes to the nucleus.
+- *Place*: one state of the atom. One place, one electron (V-38, candidate).
+
+## The chain at a glance
+
+| Step | What | Records | Status |
+| --- | --- | --- | --- |
+| 1 | Electron spin ħ/2: inertia is split equally because there is no privileged choice | A-152, A-153, V-499 | derived |
+| 2 | "Far from the proton" is not defined inside the atom | V-502 | derived |
+| 3 | Level number k is an integer number of lagging cycles per transition | V-503 | candidate |
+| 4 | A level is one figure-eight with k lagging cycles: E = −13.6/k² eV, size k²·a₀ | V-506, R-187, X-16 | candidate |
+| 5 | The binding lies wholly in the medium around the atom | V-507, R-188 | derived |
+| 6 | Places per level 2, 8, 18, 32 and the fine structure of level 2 | V-508, R-189 | candidate |
+| 7 | The electron's own half is subtracted: J = L − ½ | V-509, R-190 | candidate |
+| 8 | Magnetic factors 2, 2/3, 4/3 | V-510, R-191 | candidate |
+| 9 | Periods 2, 8, 8, 18, 18, 32 from the order "k + ℓ, then k" | V-511, R-192 | candidate |
+| 10 | Depth is set by ℓ; the S loop is at the proton once per transition; hyperfine 1S/2S = 8 | V-512, R-193 | candidate |
+| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-517 | computed; not yet passing |
+
+## 1. The electron and the atom as single systems
+
+**A-152 (author).** Inertia is split equally between the two ends of the lag exchange, because there is no privileged choice, and in such a case symmetry must hold.
+
+**A-153 (author).** The electron is one system, like the atom: 1 + 1 ≠ 2 (A-107). The atom is not "electron + proton" like Lego; it is a new system.
+
+**A-154 (author).** The atom closes at every step, always; otherwise it would fall apart. Symmetry is a consequence of non-contradiction.
+
+**V-499 (derived, under V-12, V-212, V-274).** The electron's spin ħ/2 follows from the postulates.
+1. The lag of a particle behind the global figure-eight is one exchange with two ends: one on the core, which moves along the circuit, and one on the global figure-eight, which does not (A-09, A-60).
+2. There is no privileged choice (A-152), so inertia is split equally: half moves along the circuit. A-97, earlier an author's choice, now follows from A-152.
+3. The electron is one system (A-153), so the moment of the circuit is (m/2)·c·R = ħ/2 at R = ħ/(mc). The charge moves whole, so μ = μ_B and g = 2.
+4. Weak points: the circuit speed c and R = ħ/(mc) were chosen by data (V-12); the rule for adding the spins of parts stays a candidate.
+
+**V-500, V-501 (computed; toy models).** Counting the contacts of the atom on one picture depends on the neighbourhood, not on the dimension. A closed path of the electron around the proton exists in a plane and not on a line. Neither model gives the levels or the shells.
+
+**V-502 (derived, under V-12).** "Far" is not defined inside the atom.
+1. Distance is a count of steps along a chain (V-491). There is no medium between the parts of the atom (A-62) and no void (A-06). So there is no chain to count between the electron and the proton. Their link is their own exchange, always one step (A-151).
+2. The size a₀ = 137 circuit radii is not a gap between the parts. It is a count of the system itself: the transfer steps per transition (V-170). For the medium (light, other particles) the atom has size a₀.
+3. Closure at every step (A-154) and one shared act per transition do not conflict. The first says the system is whole; the second is the lag of one cycle per transition, that is, the binding energy.
+
+## 2. Hydrogen levels
+
+**V-503 (candidate).** After a transition the system is in the same state (A-02, A-154). So the lag per transition is an integer number of cycles k; a fraction would leave a different state. k = 0 is no binding; k = 1 is the ground state.
+
+**V-504 (contradiction) and X-16.** The reading "level n = n figure-eights with a loop of size a₀" gives the hydrogen lines, but its largest loop moment is μ_B/n. The Zeeman data (D-118) need μ_B already at n = 2. This reading is withdrawn.
+
+**V-506 (candidate; R-187).** A level is one figure-eight with k lagging cycles.
+1. **Derived** (under V-12). From the equations of V-170: β·A/R_e = k.
+2. **Derived** (V-507). The 1/r binding lies wholly in the medium around the atom, with a factor of exactly 1. Per step, in units of mc²: motion β²/2 (A-39), binding −α·R_e/A.
+3. **Reading.** The atom closes at every step and does not fall apart (A-154), so its size does not change from transition to transition: the energy is stationary in size.
+4. **Computed** (R-187). Hence A = k²·a₀, β = α/k and E = −13.6/k² eV. The hydrogen lines of D-117 agree to 2·10⁻⁵. The largest loop moment is k·μ_B, which the Zeeman data allow.
+5. **Chosen by data.** Of the readings, only this one is left: β = α on all levels is excluded by the lines, and the reading of V-504 by the magnetic data. Steps 2–4 repeat Bohr's derivation, so the result was known. What is W's own: the integer k from closure, the 1/r law through the medium (V-234), and the constant size from A-154.
+
+**V-507 (derived; R-188).** The binding of the electron to the proton lies wholly in the medium around the atom.
+1. The binding energy of two charges is the cross term of their shares in the cells (V-245, V-234). In a layer around the proton inside the atom (r < A), the continuations of the electron enter and leave equally (Gauss rule F1, V-109), and the proton's share is the same on all cells of the layer (F2, V-110). So the binding in such a layer is exactly zero. Outside (r > A) the continuations pass through, and the total is −e²/A.
+2. So A-62 ("no medium between the parts"), in the sense of binding, follows from F1 and F2.
+3. **Computed.** The zero holds per layer, not at every point. If A-62 were read as "no binding in the narrow region between the parts", the binding would be 1.285·e²/A, and the ground level would disagree with the data.
+4. **By data** (D-119). A-62 cannot mean "no points of the medium inside the atom": the parts' own fields would vanish, about 3.4 MeV for the proton, while the atom's mass differs from the sum of its parts by 13.6 eV.
+
+## 3. Places on a level, fine structure and magnetic factors
+
+**V-508 (candidate; R-189).** A level k has k sublevels, by the integer closure number L = 1 … k. Only one counting gives 2, 8, 18, 32 places.
+1. **Candidate.** The loop turns from circuit to circuit. A transition closes when the atom is in the same state, and for a turning loop this means two integers at once: L (by direction) and n_r (by distance), k = n_r + L. L ≥ 1: at L = 0 the loop is a straight line through the proton (A-24). L ≤ k: the circle.
+2. **Computed.** The sublevel energies differ slightly. On k = 2 the splitting is 10 949.6 MHz against 10 969.1 MHz measured (D-120), −0.18 %. There are k different energies on level k, as in the fine structure. Sublevel L corresponds to j + ½, not to l. The Lamb shift (D-33) is zero here and is not described.
+3. **Computed.** Counts of places: variant 1 gives 3, 8, 15, 24; variant 2 gives 3, 11, 23, 39; variant 3 gives 2, 6, 12, 20; variant 4 gives 2, 8, 18, 32, as in the data. Variant 4 was built after the structure of Dirac's levels was noticed; this is disclosed.
+4. **Reading.** An ellipse has two ways to cross to the other side (a turn by π around one of two axes, V-102); a circle has one. Projections are half-integer, |m| ≤ L − ½.
+
+**V-509 (candidate; R-190).** The electron's own half is subtracted from the closure number: J = L − ½.
+1. In the ground state the loop is a circle (L = 1), and neighbouring loops are turned by π (V-102), so the loop's moment averages to zero over a transition. What remains is the electron's own half (V-499): J = ½ = L − ½.
+2. **Computed.** Of three variants, only this one agrees with the data: J = ½ and two states in the ground level; j = ½ and 3/2 and 8 places on level 2. "Added" gives a ground J = 3/2; "both ways" gives 6 states.
+3. **Reading.** The half of the electron lies along the loop's moment or against it. These are two ways when L < k (in the data, l = L − 1 and l = L at one j). A circle has one way.
+
+**V-510 (candidate; R-191).** The magnetic factors 2, 2/3, 4/3 follow from the loop and the electron's half.
+1. The loop and the electron's half are two motions of one charge, not parts of the atom. The magnetic moment is the area swept by the charge's path; for two motions of different frequency it is the sum of two areas. Along the loop the whole electron moves (factor 1). In the half the charge moves whole but the inertia is half (factor 2).
+2. **Reading.** J is conserved (A-154). The loop turns from circuit to circuit, so the loop moment and the half turn around J, and only the part along J acts on the field. The squared length of a moment x is the mean over its 2x + 1 orientations with no privileged direction (A-152): 3·⟨m²⟩ = x(x + 1). This gives 2, 2/3, 4/3, the Landé formula.
+3. **Computed.** Against Na, Rb, Cs (D-121): within 0.13 %, which is the electron anomaly. Variants "on one line" and "squared length x²" give zero for P1/2 and are excluded. With g_s = 2(1 + α/2π) (V-361), the P states are within 1σ, except Cs P3/2.
+
+## 4. Periods of the table
+
+**V-511 (candidate; R-192).** Periods 2, 8, 8, 18, 18, 32 come from 2(2ℓ + 1) places filled in the order "k + ℓ, then k".
+1. A loop with own moment ℓ on level k has 2(2ℓ + 1) places: 2, 6, 10, 14. The sum over ℓ = 0 … k − 1 is 2k².
+2. **Computed.** A new period starts when the atom takes a place on a level above all previous ones. Against the data (D-122: periods start at Z = 3, 11, 19, 37, 55, 87), only the order "k + ℓ, then k" agrees. This is the Madelung rule. "By level" gives 2, 8, 18, 32; "k + ℓ, then ℓ" and "by the W sublevel L" fail.
+3. **Reading.** The reason for the order is the depth of a place. Binding lies only in the layers outside (V-507), so inner electrons hide the nucleus. A loop with small ℓ goes inside and sees more charge, so its place is deeper: 4s fills before 3d.
+4. **Open.** Exceptions (Cr, Cu, Pd and others); the seventh period is not checked by data.
+
+**V-512 (candidate; R-193).** Depth is set by the loop's own moment ℓ, not by the closure number L. The S loop is at the proton once per transition.
+1. **Reading.** L is the closure number together with the electron's half-turn (the 2:1 rule, A-08): L = ℓ + 1 along, L = ℓ against. The S loop (ℓ = 0) flips every transition (V-102); the change of direction is an exchange at the proton, so once per transition the electron is at the proton.
+2. **Computed.** The quantum defects of Na and K (D-123) group by ℓ (spread at most 0.003), not by L (0.46–1.62): "shape by L" is excluded. The hyperfine ratio 1S/2S is 7.99972 in the data; "at the proton once per transition" gives 8, since a transition lasts ∝ k³ (V-506). The deviation is 3·10⁻⁵. "Once per tick" (1) and "once per lagging cycle" (4) are excluded.
+3. In a 1/r field the energy depends only on size, so S1/2 and P1/2 of hydrogen have different shapes but one energy, and the fine structure goes by L. In a many-electron atom the field inside is not 1/r: a loop that goes deeper is deeper in energy.
+4. **Open.** Whether the fine structure through ℓ and the half gives the same as R-189 through L; the Lamb shift; the residual 3·10⁻⁵.
+
+## 5. Many-electron atoms: where the outer electron sits
+
+The test: 12 atoms and ions with a closed inner part and one electron outside (D-124). Measured: K and Ca⁺ put the electron in s; Sc²⁺ and Ti³⁺ in d; the same in the Kr and Xe rows; Ce³⁺ in f. These are the starts of periods and the entry of d and f. All counts below had their rules committed before the run.
+
+**V-513 (computed; R-194, R-195).** A smoothed model from W positions (the other electrons as a cloud of places, the field by layers) is the Thomas–Fermi equation. It gives the order only roughly: s is deepest, d and f enter late, but no variant passes.
+
+**V-514 (computed; R-196, R-197).** Inner electrons as loops of their own places (charge by time on the loop, spherical shells, field by layers, self-consistent). The outer place is right in 8–9 of 12. The entry of d and f is bracketed between variants of the loop moment: with ℓ + ½ it is one step late in all three rows, with ℓ one step early, with √(ℓ(ℓ + 1)) 9 of 12 and still late.
+
+**A-158 (author).** A loop can pass through a zone where its energy does not allow it, and be in both parts of the well, by symmetry.
+
+**V-515 (computed; R-198).** With the pass-through, p and d loops go inside (the K 3d quantum defect is 0.135 against 0.146 measured, before 0), but the outer places do not change: still 8–9 of 12.
+
+**V-516 (computed; R-199; the wave is a model bridge).** The shortfall is not in how the charge of the inner loops lies.
+1. The S loops near the centre lie almost as the official wave puts them (K: 0.68 of the 1s charge inside 0.1 Bohr radius by time, 0.71 by the wave). Replacing them by the wave removes only 5–6 % of the s shortfall; replacing all inner loops, 23–37 %.
+2. The official wave count without exchange misses in the same way: ionization energies 13–32 % low, d and f one step late in Sc²⁺, Y²⁺, La²⁺, Ce³⁺. So the shortfall is not a feature of W loops.
+3. The loop moment compared with the wave at one field: s goes with ℓ + ½, p with √(ℓ(ℓ + 1)), d with none of them.
+
+**V-517 (computed; R-200; Hartree–Fock is a model bridge).** Exchange puts the outer electron in the right place in all 12 atoms and ions and removes more than half of the s shortfall.
+1. Without exchange the wave misses 4 of 12 (Sc²⁺, Y²⁺, La²⁺, Ce³⁺: d and f one step late). With exchange it misses none.
+2. Exchange lowers d and f more than s. The d depth is 1.05–1.37 of the data with exchange, against 1.34–4.83 without; the s depth is 1.05–1.18, against 1.17–1.34. Ionization energies are 2.6–14 % below the data.
+3. So what was missing both in W loops (V-514, V-515) and in the wave without exchange (V-516) is exchange. In official theory, electrons of the same direction (spin) avoid each other, so the outer electron is repelled less by inner electrons of its own direction and sits deeper.
+4. **Open.** What stands in place of exchange in W: how a loop feels other loops of the same direction. This needs a postulate; it is not derived in W. The remaining 5–18 % of s depth is the inner part adjusting to the outer electron and, in heavy atoms, high-speed corrections near the nucleus; neither is included.
+
+## What is W's own here
+
+- The level number is an integer because the atom closes at every step (A-154).
+- The binding is in the medium around the atom, by the Gauss layers (V-507), not by a potential put in.
+- The atom's moment J = L − ½: the electron's own half is subtracted (V-509).
+- The magnetic factors come from two motions of one charge and rotation around J with no privileged direction (V-510).
+- Depth is set by ℓ, and the S loop meets the proton once per transition, which gives the hyperfine ratio 8 (V-512).
+
+The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this is a plus. All agreements were found with the answer known, so they are candidates.
+
+## Open
+
+- The Lamb shift and the residual 3·10⁻⁵ in the hyperfine ratio.
+- Why a closed inner part carries no moment.
+- Exceptions to the filling order (Cr, Cu, Pd); the seventh period.
+- In many-electron atoms, what W has in place of exchange: how a loop feels other loops of the same direction (V-516, V-517).
+
+## Programs
+
+All in [`alpha/`](../alpha), with rules (`*_rules_*.md`, committed before the run) and output (`*_output.txt`): `atom_configs`, `atom_cycle`, `atom_levels`, `atom_moment`, `atom_link`, `atom_places`, `atom_half`, `atom_g`, `atom_periods`, `atom_depth`, `atom_fill`, `atom_fill2`, `atom_shells`, `atom_shells2`, `atom_through`, `atom_ratio2`, `atom_center`, `atom_exchange`.
+
+## Sources
+
+- C. G. Parthey et al., PRL 107, 203001 (2011), arXiv:1107.3101 (hydrogen 1S–2S)
+- NIST Atomic Spectra Database, version 5.12 (Kramida, Ralchenko, Reader and NIST ASD Team, 2024): levels and ionization energies
+- D. A. Steck, *Sodium, Rubidium 87, Cesium D Line Data*, revision 2.3.4 (2025), steck.us/alkalidata (g_J factors)
+- N. Kolachevsky et al., PRL 102, 213002 (2009), arXiv:0812.3509 (hydrogen 2S hyperfine)
+- Fine structure of hydrogen 2P by level crossing, Phys. Rev. A (1972)

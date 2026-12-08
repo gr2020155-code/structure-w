@@ -40,6 +40,8 @@ Superseded: steps 9–11 of the earlier version compared the chain with 1/α(M_Z
 
 Open in this chain (X-01, spin, was resolved on 26.11 by the author's choice A-97, on which V-348 and so V-358 rest): how a W⁺W⁻ pair is produced in W (V-358 item 3); the reading "the pair remainder is q₀" (V-295).
 
+**Update of 4–5 December (read this first).** The value 137.280 ± 0.130 holds only under one reading: near the step, the screening is summed as a continuous logarithm from r = a. Space in W is discrete, and with the screening counted by points on one arrangement the chain does not pass yet: 137.67 (+4.9σ) on the same random cells where q₀ was counted (V-490, V-498). The records are translated in the section "Discreteness at the step" at the end of this file. On 6 December the author's choice A-97 (equal split of inertia) received a reason, A-152, and became a consequence (V-499; see [`atom_chain.md`](atom_chain.md)).
+
 ## Author's postulates
 
 | ID | Postulate |
@@ -337,3 +339,42 @@ Narrowing the band (rules written before the calculation). (a) Hadrons from data
 ### R-115
 
 `tail_gee.py` (rules before the calculation, commit ead765c). (1) Narrow resonances with Γ_ee from PDG 2026 (D-76): N1 = 0.1500, as in R-97. If Γ_ee is converted to α(0) (1/α(M) by the link V-337: 133.6 at J/ψ, 132.1 at Υ), N2 = 0.1423, a difference of −0.008. (2) Excess tail, base without the tail 136.700: H1 (one E₀ = 312.8 MeV) +0.581 — 137.280 (+1.9σ), passes; H3 (t from m_t) 137.288; H4 (up to m_P) 137.292 (+2.0σ); H2 (own E₀ per species) 137.484 (+3.4σ); H5 (frozen excess) 138.71 (+12.9σ); H6 (no excess above 58 GeV) 136.715 (−2.5σ). Systematic of H1 ±0.012. The expectation was disclosed in the rules and was met.
+
+## Discreteness at the step (4–5 December)
+
+These records came from an audit of the core (X-15: seven collisions found when the postulates are read literally) and from the author's question: "Are we applying continuity to discrete space?"
+
+### V-486 · open (collision 5)
+An exchange moves a point to its neighbour's place, so the distance between the partners is the path per tick cτ (A-01, A-06, A-19), and by A-80 it is also the diameter of the act's circle. But V-271 takes the step a = cτ and the diameter a/π. Three branches: (a) keep c_g = 1 and a = 2π·l_P, with neighbours at cτ/π, against A-06 and A-01; (b) diameter = a and one coupling unit for gravity and charge, c_g = π, which makes the atom wrong by a factor π and is rejected by data; (c) diameter = a and different units: π for gravity, 1 for charge, a = √(4π)·l_P. The weak point of (c): the horizon 2Gm/c² is taken from general relativity.
+
+### V-487 · computed (R-175)
+Branch (c) fails the α data: the chain runs from the step up to the particle sizes, so it depends on the step. Every e-fold decrease of a adds κ·ΣN_cQ² = 1.70 to 1/α far away. At a = √(4π)·l_P the chain gives 138.26 against 137.036 (+9.4σ). *Corrected on 4.12:* this holds only with the continuous logarithm at the step (V-490).
+
+### V-488, V-489 · computed (R-176, R-177)
+A smaller π at the step (A-67: π is different at small distances) shortens the step and adds to 1/α. Only the source could compensate, and simple powers overshoot by 9–450σ. Exact compensation needs a power of 0.02–0.11 with no rule behind it. Collision 5 is not resolved by a small π.
+
+### V-490 · open
+At the step itself the 1/α chain uses continuity in discrete space, and the result depends on it.
+1. The screening is summed as an integral from r = a (a logarithm). In discrete space it is a sum over layers, and the constant at the first layers is not derived. Different ways of counting shift 1/α by −0.7 to +3.3 (R-178), far more than σ = 0.13.
+2. So "1.9σ in favour of a = 2π·l_P" (R-113) and "branch (c) rejected at +9.4σ" (V-487) hold only under the reading "continuous logarithm from a". The step cannot be chosen by α until the layer count is derived.
+3. q₀ on Poisson clouds does not contradict the postulates: places have different sizes, the step on average, and no gaps (A-89, V-307).
+4. Far from the step (r ≫ a) the continuous limit is legitimate: corrections are of order (a/r)².
+
+### A-150, A-151 (author)
+A point is an indivisible cell, an "atom" of space; it has no centre. Space in W is continuous and discrete at once: points are points locally and a field of possibilities globally. There is no "void" between points, because a void is not defined. It is always one step, however far apart neighbouring points look in a schematic picture.
+
+### V-491 · derived; V-492 · candidate
+Distance between points is not a segment and not a void: it is a count of steps (A-01, A-06, A-150). Neighbours are one step apart; there is no half step. The distance between far points is the number of transitions from neighbour to neighbour, along the shortest chain. Inside one step there is no circle and no diameter as lengths, so the "π" between neighbours is a ratio of counts. This removes the geometric part of collision 5, but does not give the step in metres and does not remove the dependence of α on the first layers.
+
+### V-493 · computed (R-179, R-180); V-494 · candidate
+π from step counts on a plane. Regular lattices do not give 3.14: squares give 4, hexagons exactly 3. Disordered neighbourhoods give a round circle and π about 3.17–3.18 at R = 200, still decreasing. The reading "neighbours are the next points along figure-eights of many directions" gives a regular 2K-gon with π_K → 3.14159 as K grows: π then follows from the number of directions, which is large but finite (A-100). The reading "all neighbourhoods equally weighted" gives no plane. Three dimensions were not counted.
+
+### V-495, V-496 · candidate; V-497 · computed (R-181, R-182)
+Distances are integers only, so ways of counting with n ± ½ drop out. On the neighbourhood of eight-planes, with the layers counted from the second step, 1/α = 137.15 (+0.9σ) at the old step, with no continuity at the step. But q₀ counted on the same neighbourhood is 0.0675 instead of about 0.123, which gives 1/α ≈ 290. So the 0.9σ combined two different arrangements (layers on planes, q₀ on random clouds) and is not a self-consistent check. Starting from the second layer rests on A-81 (nothing to screen inside the act), but the whole first layer of 6 neighbours is removed while only one partner takes part in the act: this does not follow from the postulates.
+
+### V-498 · computed (R-182, R-183)
+The α calculation done wholly on one arrangement does not pass.
+1. Random cells (q₀ = 0.12289) with the layers at the step counted by points, distance as a number of transitions (A-151): 1/α = 139.77 from the first layer, 137.67 from the second (+4.9σ), against 137.036.
+2. Planes of figure-eights: q₀ = 0.0675, 1/α ≈ 290.
+3. The earlier 137.28 (+1.9σ) comes only with the continuous logarithm at the step.
+4. **Open.** The reading "D/a is a length, not a number of transitions" would give 136.98 (−0.4σ) from the second layer. But it conflicts with A-151 and V-491 and relies on skipping the first layer, which does not follow from the postulates, so it is not counted as a pass. Not derived: the edge at the step, the surface of the form, "the remainder is q₀".

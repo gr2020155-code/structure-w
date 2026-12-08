@@ -73,6 +73,27 @@ Details and statuses: [`particles_chain.md`](particles_chain.md), [`hadrons_chai
 
 Rejected by raw data on the way (also a result): "age × today's rate = 1" (V-424); counting neutrino cross-sections with a region set by the outgoing lepton (V-420); a nucleon of parts only for ν̄/ν (V-421).
 
+## New since 4 December (the step of space, atoms)
+
+Details: [`alpha_chain.md`](alpha_chain.md) (section "Discreteness at the step") and [`atom_chain.md`](atom_chain.md).
+
+**The α value depends on the count at the step (V-490, V-498).** 137.280 holds only with a continuous logarithm at the step. Counted by points on one discrete arrangement, the chain gives 137.67 (+4.9σ). Until the count of the first layers is derived, the step a = 2π·l_P is not chosen by α data.
+
+**Atoms: no new predictions.** The chain reproduces known results with W explanations; all were found with the answer known.
+
+| Result | Structure W | Data | Record |
+| --- | --- | --- | --- |
+| Hydrogen levels | −13.6/k² eV, size k²·a₀ | lines agree to 2·10⁻⁵ | V-506 |
+| Places per level | 2, 8, 18, 32 | 2, 8, 18, 32 | V-508 |
+| Fine structure, 2P3/2 − 2P1/2 | 10 949.6 MHz | 10 969.1 MHz (−0.18 %) | V-508 |
+| Ground state | J = ½, two states | two states | V-509 |
+| Magnetic factors S1/2, P1/2, P3/2 | 2, 2/3, 4/3 | Na, Rb, Cs to 0.13 % | V-510 |
+| Periods of the table | 2, 8, 8, 18, 18, 32 | 2, 8, 8, 18, 18, 32 | V-511 |
+| Hyperfine ratio 1S/2S | 8 | 7.99972 | V-512 |
+| Outer place in 12 one-electron atoms and ions | 8–9 of 12 (W loops); 12 of 12 with official exchange (model bridge) | — | V-514, V-515, V-517 |
+
+Not described yet: the Lamb shift, the residual 3·10⁻⁵ in the hyperfine ratio, the exceptions to the filling order (Cr, Cu, Pd), and what W has in place of exchange in many-electron atoms.
+
 ## Weak points
 
 The α result rests on three unverified links; each could shift it by a few tenths.

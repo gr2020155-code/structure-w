@@ -1,6 +1,6 @@
 # Structure W
 
-An attempt to derive the fine-structure constant α, its link to the gravitational constant G, and the pattern of particle charges from a small set of postulates about space. Only these postulates and experimental data are used; ready-made postulates of standard physics are not.
+An attempt to derive the fine-structure constant α, its link to the gravitational constant G, the pattern of particle charges, the structure of atoms and cosmology from a small set of postulates about space. Only these postulates and experimental data are used; ready-made postulates of standard physics are not.
 
 **Author of the postulates:** Hrachya Danielyan
 **Calculations and checks:** done with Claude (Anthropic) under the author's rules.
@@ -20,6 +20,8 @@ An attempt to derive the fine-structure constant α, its link to the gravitation
 | Slope of the running of α | 2/(3π) | 2/(3π) is a QED calculation; the measured growth agrees to ~15 % |
 | Charges within one generation | 0, 1/3, 2/3, 1 | ν, d, u, e |
 | Number of "colours" | 1, 3, 3, 1 | leptons 1, quarks 3 |
+
+**Caveat (4–5 December, V-490, V-498).** This value holds only under one reading: near the step of space, the screening is summed as a continuous logarithm. Space in W is discrete. When the screening is counted by points on the same arrangement where q₀ was counted, the chain gives 137.67 (+4.9σ), so the result is not yet self-consistent in discrete space. See the section "Discreteness at the step" in [`docs/alpha_chain.md`](docs/alpha_chain.md).
 
 There are no fitted parameters. One choice, which of three readings of the coupling enters the excess of hadron production, was made by the data; the rest of that step follows from the postulates, so by the author's rule it is not a fit (V-355). Below 40 GeV the hadronic part is taken from measured e⁺e⁻ → hadrons data (V-337, V-338). Only measured data are used as a check; the earlier result 136.86 relied on the QED value 1/α(M_Z) = 128.9 and is superseded. The chain is translated record by record in [`docs/alpha_chain.md`](docs/alpha_chain.md).
 
@@ -49,10 +51,12 @@ This is how G enters the α calculation: G fixes the step a, the starting point 
 
 - **All agreements were found with the answer already known.** So they are **candidates**, not proofs.
 - **One prediction was made before the data (V-414, 28.11).** The pion count for p̄ n annihilation at rest was written and pushed before the data were found. The total number of charged pions agrees to 2 % (3.22 against 3.156), but the fraction of 1-prong events is off by 5σ and the split by π⁰ fails. So this is a partial confirmation, not a full one: the count works, a selection rule is missing (see [`docs/hadrons_chain.md`](docs/hadrons_chain.md)).
+- **The α value depends on how the step is counted (V-490, V-498).** 137.280 needs a continuous logarithm at the step. Counted by points on one discrete arrangement, the chain gives 137.67 (+4.9σ); the count of the first layers is not derived from the postulates. Collision 5 of the core audit (V-486: the step against the diameter of the exchange) is open.
+- **Atoms (new in v1.4, [`docs/atom_chain.md`](docs/atom_chain.md)).** Hydrogen levels, the places 2, 8, 18, 32, the fine structure of level 2 (−0.18 %), J = L − ½, the magnetic factors 2, 2/3, 4/3 and the periods 2, 8, 8, 18, 18, 32 repeat Bohr, Sommerfeld, Dirac, Landé and Madelung with W explanations. All were found with the answer known. For many-electron atoms W does not yet say where the outer electron sits: 8–9 of 12 test atoms and ions, d and f one step late. A check with official Hartree–Fock as a model bridge shows what is missing: exchange. With it all 12 places come out right; what W has in place of exchange is open (V-516, V-517).
 - The α calculation uses **measured** particle masses (leptons, m_t) and the measured rate of e⁺e⁻ → hadrons. In the structure, masses and the weak force are still calibration (postulate A-14), not derivation.
 - The result rests on unverified links (see [`docs/alpha_chain.md`](docs/alpha_chain.md)):
   1. the W boson is not a separate species but a pair of parts already counted (V-358); how a W⁺W⁻ pair is produced in W is not derived;
-  2. the W as two parts (V-348) rests on the author's choice A-97 (half of the inertia sits with the global figure-eight), which resolved X-01 (spin);
+  2. the W as two parts (V-348) rests on A-97 (half of the inertia sits with the global figure-eight), which resolved X-01 (spin); since 6.12 A-97 follows from the author's postulate A-152 (no privileged choice, so the split is equal; V-499);
   3. "the pair remainder is q₀" (V-295), a reading made when the target was known;
   4. the excess of hadron production: the reading ε = g was chosen by the data among three (V-355).
 - Two testable differences from standard physics: above ~160 GeV α grows faster (V-294, V-358); e⁺e⁻ → μ⁺μ⁻ pairs are produced 0.73 % more often than the point-like rate, against 0.17 % in QED (V-355, V-356). Current data are not precise enough for either: the second needs 0.28 %, the best today (CMD-3) is 0.63 %.
@@ -68,6 +72,7 @@ This is how G enters the α calculation: G fixes the step a, the starting point 
 - [`docs/cosmology_chain.md`](docs/cosmology_chain.md) — the cosmology chain in English: redshift without expansion, the law of link density, the relic spots, the share of mass, the Hubble tension, antimatter, the 10¹²⁰ problem and the age test (A-90 … A-109, V-367 … V-402, V-423, V-424, X-13).
 - [`docs/particles_chain.md`](docs/particles_chain.md) — points, the photon and the neutrino in English: what a photon is, why it has no rest mass, neutrino oscillations and mass ordering, why a neutrino passes through matter (A-18, A-19, A-109, V-46, V-47, V-416 … V-419).
 - [`docs/hadrons_chain.md`](docs/hadrons_chain.md) — the hadrons chain in English: closure types, annihilation, the p̄ n prediction made before the data, colour factors, neutrinos on nucleons, anti-parts and the nucleon size (V-409 … V-415, V-420 … V-422).
+- [`docs/atom_chain.md`](docs/atom_chain.md) — the atom chain in English: the electron's spin from equal split, hydrogen levels, places on a level, the fine structure, J = L − ½, magnetic factors, the periods of the table, and many-electron atoms (A-152 … A-158, V-499 … V-517, X-16).
 
 **Language.** The matrix, calculation rules and program comments are in Russian, the author's working language; the records of the α and G chain are translated in `docs/alpha_chain.md`. Record IDs use Cyrillic letters: А = A (postulate), Д = D (data), Р = R (calculation), В = V (statement), С = S (withdrawn), Х = X (contradiction). The English texts write them in Latin letters (A-31 = А-31). Russian originals of the documents are in `docs/*_ru.md`.
 
