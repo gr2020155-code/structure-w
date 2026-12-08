@@ -1,0 +1,12 @@
+
+=== Внешний электрон: без обмена (волна, «себя не закрывает») и с обменом (Хартри–Фок)
+Traceback (most recent call last):
+  File "C:\Users\uzer\Desktop\Новая папка\alpha\atom_exchange.py", line 266, in <module>
+    res[key] = {f'{k}{letters[l]}': (outer_hartree(Z, core, q, u, k, l) if key == 'без' else outer_hf(Z, core, q, ph_f, k, l)) * HC
+                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uzer\Desktop\Новая папка\alpha\atom_exchange.py", line 193, in outer_hf
+    return dense_state(F, k, l, g * 1.02)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uzer\Desktop\Новая папка\alpha\atom_exchange.py", line 145, in dense_state
+    raise RuntimeError(f'обмен: нет места {k}{letters[l]}')
+RuntimeError: обмен: нет места 4f
