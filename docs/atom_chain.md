@@ -28,7 +28,7 @@ This file translates the matrix records from 6–8 December on the atom: the ele
 | 8 | Magnetic factors 2, 2/3, 4/3 | V-510, R-191 | candidate |
 | 9 | Periods 2, 8, 8, 18, 18, 32 from the order "k + ℓ, then k" | V-511, R-192 | candidate |
 | 10 | Depth is set by ℓ; the S loop is at the proton once per transition; hyperfine 1S/2S = 8 | V-512, R-193 | candidate |
-| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-518 | computed; not yet passing |
+| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-519 | computed; not yet passing |
 
 ## 1. The electron and the atom as single systems
 
@@ -134,6 +134,16 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 6. A photon has no particle closure and no 2:1 rule (A-19), so a swap does not change the sign, and any number of photons can share a state (V-477).
 7. R-200 used the simplest Σ that obeys point 2 (the swapped product of single-electron loops), so its exchange term is point 4, not something added from outside. Its result (12 of 12, 58 % of the s shortfall removed) is what points 2–4 give, on one condition: the single-electron continuations in the field are taken from the wave (bridge). **Open:** the remaining 5–18 % of s depth.
 
+**V-519 (candidate; from V-436 and A-04; author: «derive the form», 9 December).** The form of one electron's continuations in the field of the atom is the stationary Schrödinger equation, so the wave in R-199 and R-200 is W's own continuations, not a bridge.
+1. The sum of continuations in a cell, Σ, is a shift in the plane of the loop: a number with a size and an angle (the place in the cycle, V-40).
+2. Continuations go from a cell to its neighbours, layer by layer, linearly (A-32, A-64, A-35). The atom closes at every step (A-154), so the pattern repeats and only the place in the cycle turns, by E/ħ per unit time (A-04).
+3. Where p is the same, the place in the cycle makes a full turn over λ = h/p (A-04) in any direction: no direction is privileged (A-152).
+4. (Mathematics.) A linear rule between neighbours that is the same in all directions, whose running pattern has length h/p, gives ∇²Σ + (p/ħ)²Σ = 0 for a pattern smooth on the step. Corrections are of order (step/λ)², about 10⁻⁴⁹ for an electron in an atom: discreteness does not show at this size.
+5. In the atom p changes from place to place as for the loops: the reserve of change per step splits into transfer and internal change by squares (A-39), and the binding −α/r lies in the medium (V-507). At low speed p²/2m = E − V: the stationary Schrödinger equation. Where p² < 0 the pattern falls off but not to zero, so passing through the forbidden zone (A-158) comes by itself. The pattern does not run off to infinity, which gives the levels; for hydrogen −13.6/k² eV, as for the loops (V-506).
+6. W loops are the rays of this pattern where p changes little over λ; the loop closure ∫p dr = π(n_r + γ) is its limit. Loops and wave are one thing at two levels of detail; where they differ (near the center, V-516), the full pattern is more exact.
+7. With V-518, R-200 is a W count, not a bridge: the outer electron in place in 12 of 12, 58 % of the s shortfall removed, ionization energies 2.6–14 % below the data. By A-157 this repeats Schrödinger's own route from de Broglie waves; the W explanation is the continuations of loops.
+8. **Open:** the remaining 5–18 % of s depth: the exact A-39 instead of low speed (a correction near the nucleus, needed in heavy atoms such as Cs and Ba⁺; the electron's own half, V-509, is not in this equation) and the consistency of a pair beyond the simplest form (whole ≠ sum, A-107).
+
 ## What is W's own here
 
 - The level number is an integer because the atom closes at every step (A-154).
@@ -141,6 +151,7 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 - The atom's moment J = L − ½: the electron's own half is subtracted (V-509).
 - The magnetic factors come from two motions of one charge and rotation around J with no privileged direction (V-510).
 - Depth is set by ℓ, and the S loop meets the proton once per transition, which gives the hyperfine ratio 8 (V-512).
+- Exchange is the sign of a swap of two same-direction electrons, a half-cycle shift from A-03 (V-518); the wave is the continuations of loops, and loops are its rays (V-519).
 
 The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this is a plus. All agreements were found with the answer known, so they are candidates.
 
@@ -149,7 +160,7 @@ The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this i
 - The Lamb shift and the residual 3·10⁻⁵ in the hyperfine ratio.
 - Why a closed inner part carries no moment.
 - Exceptions to the filling order (Cr, Cu, Pd); the seventh period.
-- In many-electron atoms: exchange now has a W reading (V-518, candidate); the single-electron continuations in the field are still taken from the wave, and the remaining 5–18 % of s depth is not counted.
+- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the remaining 5–18 % of s depth (the exact A-39 near the nucleus, a pair beyond the simplest form) is not counted.
 
 ## Programs
 
