@@ -28,7 +28,7 @@ This file translates the matrix records from 6–8 December on the atom: the ele
 | 8 | Magnetic factors 2, 2/3, 4/3 | V-510, R-191 | candidate |
 | 9 | Periods 2, 8, 8, 18, 18, 32 from the order "k + ℓ, then k" | V-511, R-192 | candidate |
 | 10 | Depth is set by ℓ; the S loop is at the proton once per transition; hyperfine 1S/2S = 8 | V-512, R-193 | candidate |
-| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-523 | computed; not yet passing |
+| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-524 | computed; s depth closes, outer place 11 of 12; d and f open |
 
 ## 1. The electron and the atom as single systems
 
@@ -177,6 +177,14 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 7. Two terms of the same order need no new positions: (a) the swapped term, a joint shift with the two same-direction electrons swapped, sign −1 (V-518), which is the "exchange with the shifted inner part" of V-521 point 7; (b) the occupied place: the inner part also makes pair shifts on its own, and those that would go through the place of the outer electron are now forbidden (V-518 point 5), so the binding is slightly weaker.
 8. **Open.** The shifted inner part itself shifts other inner loops (screening, the self-consistent variant of R-202): the next order. Officially the whole of points 3–7 is second-order many-body perturbation theory (the Brueckner correction); the W explanation is the joint shift of a pair with a common Σ. The count is next, with rules before the run.
 
+**V-524 (computed; R-203; author: «yes, compute», 9 December).** The joint shift of a pair with the delay (V-523) closes the remaining s depth: the mean s depth ratio minus 1 over 13 systems is −0.010, all within 0.980–1.007; the outer place is right in 11 of 12. Rules and expectation were committed before the run; the method checks (angular factors, and the point limit reproducing R-202 to 0.15–0.17 %) are recorded in them.
+1. s: from +0.068 (R-201) to −0.010 (the point limit without the delay gives −0.040; R-202 gave −0.032). By the rule set before the run: "the delay closes the remainder". Ionization energies of the alkali atoms and +1 ions are now within −0.5 … +1.7 % of the data (R-200: 2.6–14 % low): Na 41 243 (41 449), Cs 31 779 (31 406), Ba⁺ 82 061 (80 686) cm⁻¹.
+2. The delay goes as derived in V-523 point 5: the ratio "with delay / point" of the direct term is 0.93 (0.90–0.96) for states that hardly enter the inner part (the list of R-202), so the point is almost right there; 0.71 for s and p; 0.61 (0.53–0.70) for d and f that enter it. Measure 2 as written (all d and f against s and p) gives "no", 0.738 against 0.710, because the d and f group mixes entering and non-entering states; this was named before the results, and the split by the R-202 list was made after the count.
+3. Places: 9 (R-202) → 11 of 12. Ca⁺ 3d is above 4s again (12 680 cm⁻¹, data 13 650), Ba⁺ 5d is above 6s again (385, data 4874); in La²⁺, 4f falls 19 596 cm⁻¹ below 5d (data: 7195 above).
+4. The swapped term reduces the direct one by 14 % on average and the occupied place by another 13 % (up to 34 % for d and f); neither needs a new position. The cut in ℓ costs 0.4 % (up to 1.1 %); no resonances.
+5. (Reading.) The remainder is in the states that enter deepest: d of the ions are 3–9 % too deep, 4f of La²⁺ and Ce³⁺ 20–30 %. In second order the shift of the inner part does not shift its other loops (V-523 point 8); this screening weakens the binding where the outer electron pulls the inner loops hardest, that is, for d and f.
+6. **Open.** Screening (the next order); the order of 4f and 5d in La²⁺. Found after the run: for the most diffuse loop, 4f of K, Rb and Cs, the full eigen-decomposition is slightly inaccurate (95 cm⁻¹); this does not affect the measures.
+
 ## What is W's own here
 
 - The level number is an integer because the atom closes at every step (A-154).
@@ -193,11 +201,11 @@ The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this i
 - The Lamb shift and the residual 3·10⁻⁵ in the hyperfine ratio.
 - Why a closed inner part carries no moment.
 - Exceptions to the filling order (Cr, Cu, Pd); the seventh period.
-- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (V-521, candidate). Counted (V-522): right outside the inner part, too much inside it. The delay inside is derived as a joint shift of a pair with two frequency mismatches (V-523, candidate), not yet counted.
+- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (V-521, candidate). Counted (V-522): right outside the inner part, too much inside it. The delay inside is derived as a joint shift of a pair with two frequency mismatches (V-523, candidate) and counted (V-524): the s remainder is closed (mean −0.010), places 11 of 12. Open: screening, which d and f still need (3–30 % too deep), and La²⁺.
 
 ## Programs
 
-All in [`alpha/`](../alpha), with rules (`*_rules_*.md`, committed before the run) and output (`*_output.txt`): `atom_configs`, `atom_cycle`, `atom_levels`, `atom_moment`, `atom_link`, `atom_places`, `atom_half`, `atom_g`, `atom_periods`, `atom_depth`, `atom_fill`, `atom_fill2`, `atom_shells`, `atom_shells2`, `atom_through`, `atom_ratio2`, `atom_center`, `atom_exchange`, `atom_relat`, `atom_polar`.
+All in [`alpha/`](../alpha), with rules (`*_rules_*.md`, committed before the run) and output (`*_output.txt`): `atom_configs`, `atom_cycle`, `atom_levels`, `atom_moment`, `atom_link`, `atom_places`, `atom_half`, `atom_g`, `atom_periods`, `atom_depth`, `atom_fill`, `atom_fill2`, `atom_shells`, `atom_shells2`, `atom_through`, `atom_ratio2`, `atom_center`, `atom_exchange`, `atom_relat`, `atom_polar`, `atom_delay`.
 
 ## Sources
 
