@@ -28,7 +28,7 @@ This file translates the matrix records from 6–8 December on the atom: the ele
 | 8 | Magnetic factors 2, 2/3, 4/3 | V-510, R-191 | candidate |
 | 9 | Periods 2, 8, 8, 18, 18, 32 from the order "k + ℓ, then k" | V-511, R-192 | candidate |
 | 10 | Depth is set by ℓ; the S loop is at the proton once per transition; hyperfine 1S/2S = 8 | V-512, R-193 | candidate |
-| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-522 | computed; not yet passing |
+| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-523 | computed; not yet passing |
 
 ## 1. The electron and the atom as single systems
 
@@ -167,6 +167,16 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 4. (Reading.) The overshoot grows with how deep the electron enters (for s: down a column and with charge, Na 1.28, Cs 1.56, Ce³⁺ 1.88), not with the size of α. The computed α₁ of the inner part is about 30 % below precise official values (Cs⁺ 10.9 against 15.6–15.8); with the right α the overshoot would be larger (the uncoupled variant gives −0.078). This is what V-521 point 7 said before the run: inside the inner part the outer electron moves as fast as the inner ones, so the condition of point 4 does not hold there.
 5. **Open.** Incomplete adjustment inside (a delay: the inner part follows the electron's path over the time of its own loop, not its place) and exchange of the shifted inner part in the added field (which would raise α₁). Without these the places are worse than with no adjustment.
 
+**V-523 (candidate; author: «derive it», 9 December).** The delayed adjustment is a joint shift of a pair: the outer electron and an inner loop shift together, and the weight of the shift is divided by the sum of two frequency mismatches, the inner one and the outer one. Without the outer mismatch this is V-521 (a point charge); with it, the term falls inside the inner part.
+1. The outer electron and an inner one are a pair: counting goes by pairs of places with a common Σ(x₁, x₂), not by a product (V-436 point 9; whole ≠ sum, A-107). R-200 took the simplest Σ, the swapped product; V-521 took the product with the inner part adjusted to a point. Both are limits of the common Σ of the pair.
+2. The continuations of each of the two obey the stationary equation (V-519); they are linked by the Coulomb link 1/r₁₂ (V-234). The common Σ of the pair obeys the same equation for two places with this link.
+3. In the link: Σ = Σ₀ + Σ₁ + …, where Σ₀ is the determinant of R-200 and Σ₁ is the joint shifts: the outer electron from its place v to n, the inner one from a to a free m. The weight of a shift is the link ⟨nm|1/r₁₂|va⟩ divided by (ε_n − ε_v) + (ε_m − ε_a): both loops are off their own frequency during the shift (A-04, E = ħω). The energy is second order and negative.
+4. If the outer mismatch is dropped ("the inner loops are much faster", V-521 point 4), the sum over all places n gathers the outer electron into a point, and the energy is ⟨v|V(r)|v⟩ with V(r) of R-202 (uncoupled, all k), up to occupied places. V-521 is a limit of the joint shift, not a different effect.
+5. ε_n − ε_v is how much the outer electron must change its frequency for its form to stand at a place. To stand in a region of size d it needs continuations with λ ≲ d, so the mismatch is about h²/(2m·d²). Outside the inner part d is about the distance to it, the mismatch is small and the point charge holds (V-522 point 1). Inside, d is the size of a shell of the inner part, the outer mismatch is as large as the inner one, the denominator grows two times or more and the term falls. Expected: s and p change little, d and f, which enter deeper, change a lot; the places should come back.
+6. (Reading.) This is the delay: over the time of its own loop the inner part sees not the place of the outer electron but a piece of its path. Outside, the electron hardly moves in that time: a point. Inside, it moves as fast as the inner ones and crosses the shell; averaged over the path it has almost no direction (V-521 point 3), so the shift is smaller.
+7. Two terms of the same order need no new positions: (a) the swapped term, a joint shift with the two same-direction electrons swapped, sign −1 (V-518), which is the "exchange with the shifted inner part" of V-521 point 7; (b) the occupied place: the inner part also makes pair shifts on its own, and those that would go through the place of the outer electron are now forbidden (V-518 point 5), so the binding is slightly weaker.
+8. **Open.** The shifted inner part itself shifts other inner loops (screening, the self-consistent variant of R-202): the next order. Officially the whole of points 3–7 is second-order many-body perturbation theory (the Brueckner correction); the W explanation is the joint shift of a pair with a common Σ. The count is next, with rules before the run.
+
 ## What is W's own here
 
 - The level number is an integer because the atom closes at every step (A-154).
@@ -183,7 +193,7 @@ The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this i
 - The Lamb shift and the residual 3·10⁻⁵ in the hyperfine ratio.
 - Why a closed inner part carries no moment.
 - Exceptions to the filling order (Cr, Cu, Pd); the seventh period.
-- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (V-521, candidate). Counted (V-522): right outside the inner part, too much inside it; the delay of the adjustment inside is open.
+- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (V-521, candidate). Counted (V-522): right outside the inner part, too much inside it. The delay inside is derived as a joint shift of a pair with two frequency mismatches (V-523, candidate), not yet counted.
 
 ## Programs
 
