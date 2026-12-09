@@ -28,7 +28,7 @@ This file translates the matrix records from 6–8 December on the atom: the ele
 | 8 | Magnetic factors 2, 2/3, 4/3 | V-510, R-191 | candidate |
 | 9 | Periods 2, 8, 8, 18, 18, 32 from the order "k + ℓ, then k" | V-511, R-192 | candidate |
 | 10 | Depth is set by ℓ; the S loop is at the proton once per transition; hyperfine 1S/2S = 8 | V-512, R-193 | candidate |
-| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-521 | computed; not yet passing |
+| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-522 | computed; not yet passing |
 
 ## 1. The electron and the atom as single systems
 
@@ -160,6 +160,13 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 6. (Reading.) The remainder of V-520 follows the charge, largest in neutral atoms: there the outer electron is bound weakly, and the term is a larger share of its depth. To be checked by the calculation.
 7. **Open.** Where the outer electron passes through the inner part, the inner part cannot follow fully, so "it always follows" gives too much there; exchange of the outer electron with the shifted inner part is the next order. Officially this is called core polarization; the W explanation is closure at every step with the form in one place.
 
+**V-522 (computed; R-202; author: «yes, compute», 9 December).** "The inner part always follows" (V-521 point 4) holds outside the inner part and overshoots inside it: the deeper the outer electron enters, the more it overshoots. Rules and expectation were committed before the run.
+1. Outside: for states that hardly enter the inner part (4f in K, Rb, Cs, Ca⁺, Sr⁺, Sc²⁺; 3d in Na), the adjustment removes 75–90 % of the remainder (Cs 4f −70 → −12 cm⁻¹, Sc²⁺ 4f −773 → −79). The variant without self-consistency gives slightly too much; the data lie between the two.
+2. The added term as a share of s depth falls with charge: neutral 0.127, +1 0.101, +2 0.080, +3 0.067. The reading of V-521 point 6 holds.
+3. Inside: the mean s depth ratio minus 1 goes from +0.068 to −0.032, and all 13 s levels are now deeper than the data (Na 0.986 … Cs 0.940). By the rule set before the run this is "closes with overshoot". The added term is 1.3–1.9 times what is missing for s and p, 3–14 times for d, and 8 and 22 times for 4f in La²⁺ and Ce³⁺. The outer place drops from 12 of 12 to 9: in Ca⁺, Ba⁺ and La²⁺ a d or f level falls below the observed lowest one.
+4. (Reading.) The overshoot grows with how deep the electron enters (for s: down a column and with charge, Na 1.28, Cs 1.56, Ce³⁺ 1.88), not with the size of α. The computed α₁ of the inner part is about 30 % below precise official values (Cs⁺ 10.9 against 15.6–15.8); with the right α the overshoot would be larger (the uncoupled variant gives −0.078). This is what V-521 point 7 said before the run: inside the inner part the outer electron moves as fast as the inner ones, so the condition of point 4 does not hold there.
+5. **Open.** Incomplete adjustment inside (a delay: the inner part follows the electron's path over the time of its own loop, not its place) and exchange of the shifted inner part in the added field (which would raise α₁). Without these the places are worse than with no adjustment.
+
 ## What is W's own here
 
 - The level number is an integer because the atom closes at every step (A-154).
@@ -176,11 +183,11 @@ The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this i
 - The Lamb shift and the residual 3·10⁻⁵ in the hyperfine ratio.
 - Why a closed inner part carries no moment.
 - Exceptions to the filling order (Cr, Cu, Pd); the seventh period.
-- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron: derived (V-521, candidate), not yet counted.
+- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (V-521, candidate). Counted (V-522): right outside the inner part, too much inside it; the delay of the adjustment inside is open.
 
 ## Programs
 
-All in [`alpha/`](../alpha), with rules (`*_rules_*.md`, committed before the run) and output (`*_output.txt`): `atom_configs`, `atom_cycle`, `atom_levels`, `atom_moment`, `atom_link`, `atom_places`, `atom_half`, `atom_g`, `atom_periods`, `atom_depth`, `atom_fill`, `atom_fill2`, `atom_shells`, `atom_shells2`, `atom_through`, `atom_ratio2`, `atom_center`, `atom_exchange`.
+All in [`alpha/`](../alpha), with rules (`*_rules_*.md`, committed before the run) and output (`*_output.txt`): `atom_configs`, `atom_cycle`, `atom_levels`, `atom_moment`, `atom_link`, `atom_places`, `atom_half`, `atom_g`, `atom_periods`, `atom_depth`, `atom_fill`, `atom_fill2`, `atom_shells`, `atom_shells2`, `atom_through`, `atom_ratio2`, `atom_center`, `atom_exchange`, `atom_relat`, `atom_polar`.
 
 ## Sources
 
@@ -189,3 +196,4 @@ All in [`alpha/`](../alpha), with rules (`*_rules_*.md`, committed before the ru
 - D. A. Steck, *Sodium, Rubidium 87, Cesium D Line Data*, revision 2.3.4 (2025), steck.us/alkalidata (g_J factors)
 - N. Kolachevsky et al., PRL 102, 213002 (2009), arXiv:0812.3509 (hydrogen 2S hyperfine)
 - Fine structure of hydrogen 2P by level crossing, Phys. Rev. A (1972)
+- Fully relativistic coupled-cluster static dipole polarizabilities of the positively charged alkali ions from Li⁺ to 119⁺, J. Chem. Phys. (2002); Electric dipole polarizabilities of alkali metal ions from perturbed relativistic coupled-cluster theory, arXiv:1212.5910 (α₁ of Na⁺ … Cs⁺, used only as a reference for V-522)
