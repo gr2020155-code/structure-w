@@ -28,7 +28,7 @@ This file translates the matrix records from 6–8 December on the atom: the ele
 | 8 | Magnetic factors 2, 2/3, 4/3 | V-510, R-191 | candidate |
 | 9 | Periods 2, 8, 8, 18, 18, 32 from the order "k + ℓ, then k" | V-511, R-192 | candidate |
 | 10 | Depth is set by ℓ; the S loop is at the proton once per transition; hyperfine 1S/2S = 8 | V-512, R-193 | candidate |
-| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-520 | computed; not yet passing |
+| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-521 | computed; not yet passing |
 
 ## 1. The electron and the atom as single systems
 
@@ -151,6 +151,15 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 4. The remainder now follows the charge: largest in neutral atoms (Cs 1.128, Rb 1.114, K 1.102, Na 1.054), 1.07 for +1 ions, 1.05 for +2, 1.04 for +3. The weaker the outer electron is bound, the more the inner part adjusting to it matters: a pair beyond the simplest form (whole ≠ sum, A-107).
 5. **Open:** in La²⁺ 4f lies 12 738 cm⁻¹ above 5d (data 7195); the correction does not change this. The inner part was not corrected; its contraction in heavy atoms is not included.
 
+**V-521 (candidate; from A-107 and A-154; author: «derive it», 9 December).** The inner part adjusts to the outer electron: the inner loops close at every step with the outer electron where it is now, not spread over its average weight. So the inner part moves away from it and screens the nucleus less, which adds binding −α_d/(2r⁴) outside the inner part.
+1. An atom with an outer electron is one system (A-107, A-153): the inner part in it is not the inner part alone (the ion). R-200 and R-201 took the inner part alone, found without the outer electron and fixed: that is the "sum" ion + electron. What is missing is the difference.
+2. The atom closes at every step (A-154). At each step the form of the outer electron is in one place; only its continuations spread over the weight |Σ|² (V-436). Each inner loop closes where its continuations agree in the field of that step, and in it the outer electron stands at its place. So the inner part feels a point charge at the place of the outer electron.
+3. The average weight of an s electron is spherical: its field at the inner part has no direction and cannot push it sideways. That is why R-200 has no such shift at all. A point charge at distance r gives a field 1/r² at the inner part: its charge, of the same sign, moves away, while the nucleus hardly moves. Near the outer electron the inner part screens the nucleus less: extra attraction.
+4. The inner loops are faster than the outer one (frequency |ε|/ħ is 5–10 times higher in the outer layers of the inner part, thousands of times in the deep ones), so the inner part re-closes while the outer electron moves a little. The extra term depends only on where the outer electron is: V(r).
+5. The shift is proportional to the field (continuations add linearly), the energy is second order and negative. Outside the inner part V = −α_d/(2r⁴) − …, where α_d, how easily the inner part shifts, comes from the inner loops themselves (V-519): nothing to fit. Inside, the term is finite and is computed from the same loops.
+6. (Reading.) The remainder of V-520 follows the charge, largest in neutral atoms: there the outer electron is bound weakly, and the term is a larger share of its depth. To be checked by the calculation.
+7. **Open.** Where the outer electron passes through the inner part, the inner part cannot follow fully, so "it always follows" gives too much there; exchange of the outer electron with the shifted inner part is the next order. Officially this is called core polarization; the W explanation is closure at every step with the form in one place.
+
 ## What is W's own here
 
 - The level number is an integer because the atom closes at every step (A-154).
@@ -167,7 +176,7 @@ The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this i
 - The Lamb shift and the residual 3·10⁻⁵ in the hyperfine ratio.
 - Why a closed inner part carries no moment.
 - Exceptions to the filling order (Cr, Cu, Pd); the seventh period.
-- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (A-107), not counted.
+- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron: derived (V-521, candidate), not yet counted.
 
 ## Programs
 
