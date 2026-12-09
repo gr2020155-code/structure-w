@@ -28,7 +28,7 @@ This file translates the matrix records from 6–8 December on the atom: the ele
 | 8 | Magnetic factors 2, 2/3, 4/3 | V-510, R-191 | candidate |
 | 9 | Periods 2, 8, 8, 18, 18, 32 from the order "k + ℓ, then k" | V-511, R-192 | candidate |
 | 10 | Depth is set by ℓ; the S loop is at the proton once per transition; hyperfine 1S/2S = 8 | V-512, R-193 | candidate |
-| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-525 | computed; s depth closes, outer place 11 of 12; d and f open |
+| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-526 | computed; s depth closes, outer place 11 of 12; core α₁ within 2 %; d and f open |
 
 ## 1. The electron and the atom as single systems
 
@@ -194,6 +194,8 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 6. (Reading.) Which wins for s is for the count to decide, with a check by independent data: the same chain gives α₁ of the inner parts, which is measured from spectra. After R-203 the directions of the s remainder and of α₁ (uncoupled) agree in all four alkali atoms: Na 3s is too shallow (1.007) and α₁ of Na⁺ is low (0.83 against 1.00); Cs 6s is too deep (0.987) and α₁ of Cs⁺ is high (17.2 against 15.6–15.8); K and Rb are in between. If the chain brings α₁ to the measured values, s should move towards 1 from both sides, with nothing fitted.
 7. **Open.** Beyond the chain, the outer electron and the shifted inner one interact repeatedly (ladder), and the outer loop is not recomputed. Officially points 2–5 are the screened Coulomb interaction (random-phase approximation), exchange in it (time-dependent Hartree–Fock) and the particle–hole interaction; the W explanation is a chain of shifts of one inner part, an electron not acting on itself, and the pair "shifted loop + empty place". The count goes in two steps: first α₁ with the chain, against measured values; then the second order with W instead of 1/r₁₂.
 
+**V-526 (computed, 9 December; rules before the run).** Step (a) of V-525: the same chain gives the dipole polarizability α₁ of the inner parts, which is measured from Rydberg levels. With the chain and the swapped term: Na⁺ 0.945 (measured 1.0015), K⁺ 5.460 (5.47), Ca²⁺ 3.261 (3.26), Rb⁺ 9.14 (9.0), Cs⁺ 16.12 (15.644); mean deviation 2.1 % (without the chain 6.9 %, the chain without the swapped term 30 %). By the rule written before the run: "the chain gives α₁"; the direction (V-525 point 6) is right in 4 of 4. The swapped term is required: without it α₁ is 25–35 % too low. With it the program reproduces the official calculation of the same kind (RRPA) within 0.2 % for He, Ne, Ar, Na⁺, K⁺, Ca²⁺; heavy ions come out 0.7–2.9 % higher, because RRPA includes the speed correction and this count does not. Found after the count (a reading): the second order of V-524 uses the inner response without the chain; the chain changes that response in the same direction as the V-524 remainder (Na⁺ +13 %, Cs⁺ −6.5 %, ions −3.5…−14 %, most for La³⁺ and Ce⁴⁺, where the d and 4f remainder is largest). Step (b), the second order with the screened link, is open.
+
 ## What is W's own here
 
 - The level number is an integer because the atom closes at every step (A-154).
@@ -210,11 +212,11 @@ The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this i
 - The Lamb shift and the residual 3·10⁻⁵ in the hyperfine ratio.
 - Why a closed inner part carries no moment.
 - Exceptions to the filling order (Cr, Cu, Pd); the seventh period.
-- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (V-521, candidate). Counted (V-522): right outside the inner part, too much inside it. The delay inside is derived as a joint shift of a pair with two frequency mismatches (V-523, candidate) and counted (V-524): the s remainder is closed (mean −0.010), places 11 of 12. Screening, which d and f still need (3–30 % too deep), is derived as a chain of shifts of one inner part (V-525, candidate), not yet counted; La²⁺ is open.
+- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (V-521, candidate). Counted (V-522): right outside the inner part, too much inside it. The delay inside is derived as a joint shift of a pair with two frequency mismatches (V-523, candidate) and counted (V-524): the s remainder is closed (mean −0.010), places 11 of 12. Screening, which d and f still need (3–30 % too deep), is derived as a chain of shifts of one inner part (V-525, candidate); its first step, α₁ of the inner parts, is counted (V-526: 2.1 % from measured); the second order with the screened link and La²⁺ are open.
 
 ## Programs
 
-All in [`alpha/`](../alpha), with rules (`*_rules_*.md`, committed before the run) and output (`*_output.txt`): `atom_configs`, `atom_cycle`, `atom_levels`, `atom_moment`, `atom_link`, `atom_places`, `atom_half`, `atom_g`, `atom_periods`, `atom_depth`, `atom_fill`, `atom_fill2`, `atom_shells`, `atom_shells2`, `atom_through`, `atom_ratio2`, `atom_center`, `atom_exchange`, `atom_relat`, `atom_polar`, `atom_delay`.
+All in [`alpha/`](../alpha), with rules (`*_rules_*.md`, committed before the run) and output (`*_output.txt`): `atom_configs`, `atom_cycle`, `atom_levels`, `atom_moment`, `atom_link`, `atom_places`, `atom_half`, `atom_g`, `atom_periods`, `atom_depth`, `atom_fill`, `atom_fill2`, `atom_shells`, `atom_shells2`, `atom_through`, `atom_ratio2`, `atom_center`, `atom_exchange`, `atom_relat`, `atom_polar`, `atom_delay`, `atom_screen`.
 
 ## Sources
 
@@ -224,3 +226,4 @@ All in [`alpha/`](../alpha), with rules (`*_rules_*.md`, committed before the ru
 - N. Kolachevsky et al., PRL 102, 213002 (2009), arXiv:0812.3509 (hydrogen 2S hyperfine)
 - Fine structure of hydrogen 2P by level crossing, Phys. Rev. A (1972)
 - Fully relativistic coupled-cluster static dipole polarizabilities of the positively charged alkali ions from Li⁺ to 119⁺, J. Chem. Phys. (2002); Electric dipole polarizabilities of alkali metal ions from perturbed relativistic coupled-cluster theory, arXiv:1212.5910 (α₁ of Na⁺ … Cs⁺, used only as a reference for V-522)
+- J. Mitroy, M. S. Safronova, C. W. Clark, Theory and applications of atomic and ionic polarizabilities, J. Phys. B 43 (2010) 202001, arXiv:1004.3567, Table IV (measured α₁ of the inner parts, D-125; RRPA values used only as a reference for V-526)
