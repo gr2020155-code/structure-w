@@ -28,7 +28,7 @@ This file translates the matrix records from 6–8 December on the atom: the ele
 | 8 | Magnetic factors 2, 2/3, 4/3 | V-510, R-191 | candidate |
 | 9 | Periods 2, 8, 8, 18, 18, 32 from the order "k + ℓ, then k" | V-511, R-192 | candidate |
 | 10 | Depth is set by ℓ; the S loop is at the proton once per transition; hyperfine 1S/2S = 8 | V-512, R-193 | candidate |
-| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-519 | computed; not yet passing |
+| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-520 | computed; not yet passing |
 
 ## 1. The electron and the atom as single systems
 
@@ -144,6 +144,13 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 7. With V-518, R-200 is a W count, not a bridge: the outer electron in place in 12 of 12, 58 % of the s shortfall removed, ionization energies 2.6–14 % below the data. By A-157 this repeats Schrödinger's own route from de Broglie waves; the W explanation is the continuations of loops.
 8. **Open:** the remaining 5–18 % of s depth: the exact A-39 instead of low speed (a correction near the nucleus, needed in heavy atoms such as Cs and Ba⁺; the electron's own half, V-509, is not in this equation) and the consistency of a pair beyond the simplest form (whole ≠ sum, A-107).
 
+**V-520 (computed; R-201; author: «yes, compute», 9 December).** The speed correction near the nucleus, the exact A-39 together with the electron's own half, closes 41 % of the remaining s shortfall in heavy atoms.
+1. The mean s depth ratio minus 1 over 13 systems goes from 0.095 to 0.068; in heavy atoms (Cs, Ba⁺, La²⁺, Ce³⁺) from 0.128 to 0.075. The Cs ionization energy goes from 27 000 to 28 182 cm⁻¹ (data 31 406).
+2. A-39 alone, without the own half, shifts s 2.4 times more and overshoots in La²⁺ and Ce³⁺. The near-nucleus term from the own half cancels more than half of it, as for loops in hydrogen (V-508). The form of the two extra terms for a non-Coulomb field is taken from official theory (bridge); their size was checked on hydrogen against W loops (2P3/2 − 2P1/2 = 10 949.3 MHz).
+3. The outer place is right in 12 of 12 in all variants; in Ba⁺ the 6s–5d gap grows from 2193 to 3596 cm⁻¹ (data 4874).
+4. The remainder now follows the charge: largest in neutral atoms (Cs 1.128, Rb 1.114, K 1.102, Na 1.054), 1.07 for +1 ions, 1.05 for +2, 1.04 for +3. The weaker the outer electron is bound, the more the inner part adjusting to it matters: a pair beyond the simplest form (whole ≠ sum, A-107).
+5. **Open:** in La²⁺ 4f lies 12 738 cm⁻¹ above 5d (data 7195); the correction does not change this. The inner part was not corrected; its contraction in heavy atoms is not included.
+
 ## What is W's own here
 
 - The level number is an integer because the atom closes at every step (A-154).
@@ -160,7 +167,7 @@ The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this i
 - The Lamb shift and the residual 3·10⁻⁵ in the hyperfine ratio.
 - Why a closed inner part carries no moment.
 - Exceptions to the filling order (Cr, Cu, Pd); the seventh period.
-- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the remaining 5–18 % of s depth (the exact A-39 near the nucleus, a pair beyond the simplest form) is not counted.
+- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (A-107), not counted.
 
 ## Programs
 
