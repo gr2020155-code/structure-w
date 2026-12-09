@@ -28,7 +28,7 @@ This file translates the matrix records from 6–8 December on the atom: the ele
 | 8 | Magnetic factors 2, 2/3, 4/3 | V-510, R-191 | candidate |
 | 9 | Periods 2, 8, 8, 18, 18, 32 from the order "k + ℓ, then k" | V-511, R-192 | candidate |
 | 10 | Depth is set by ℓ; the S loop is at the proton once per transition; hyperfine 1S/2S = 8 | V-512, R-193 | candidate |
-| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-524 | computed; s depth closes, outer place 11 of 12; d and f open |
+| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-525 | computed; s depth closes, outer place 11 of 12; d and f open |
 
 ## 1. The electron and the atom as single systems
 
@@ -185,6 +185,15 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 5. (Reading.) The remainder is in the states that enter deepest: d of the ions are 3–9 % too deep, 4f of La²⁺ and Ce³⁺ 20–30 %. In second order the shift of the inner part does not shift its other loops (V-523 point 8); this screening weakens the binding where the outer electron pulls the inner loops hardest, that is, for d and f.
 6. **Open.** Screening (the next order); the order of 4f and 5d in La²⁺. Found after the run: for the most diffuse loop, 4f of K, Rb and Cs, the full eigen-decomposition is slightly inaccurate (95 cm⁻¹); this does not affect the measures.
 
+**V-525 (candidate; author: «derive it», 9 December).** Screening is a chain of shifts of one inner part: a shifted inner loop changes the field for the others, they shift too, and the link between the outer electron and the inner part is the sum of the chain, not 1/r₁₂. Each link of the chain has a swapped term (a shifted electron does not act on itself) and a pair "shifted loop + the place it left".
+1. The inner part is one system (A-107). Shifting loop a to m changes its field everywhere; the other loops feel it at the same step (A-154) and shift too, and their shift acts on a and on the outer electron. So the joint shift is of the outer electron with the whole inner part; the second order (V-523, R-203) takes only the first link.
+2. Shifts add linearly (A-35), so the chain is a series: W = V + VΠV + … = V(1 − ΠV)⁻¹, where Π is how the inner part shifts at the frequency of the joint shift (with the two mismatches of V-523). At zero frequency and far away this is the self-consistent variant of R-202.
+3. The inner part moves away from the field, and its added field inside opposes the field of the outer electron, so the link is weaker. The stronger the field (d and f entering deep), the stronger the weakening; the second order lacks it, so d and f come out too deep there.
+4. Each link has a swapped term: in the field made by the shifted inner part, the share of the shifted electron itself is cancelled by the swap (sign −1, V-518). Without it the chain screens too much: in R-202 the self-consistent variant with the direct part only gave α₁ 30 % below precise values.
+5. The shifted loop and the place it left are a pair: the electron moved to m is attracted to the empty place in a. In second order m is a place in the field of the full inner part; with the pair, the shift costs less and the inner part shifts more easily. Points 4–5 act against point 3.
+6. (Reading.) Which wins for s is for the count to decide, with a check by independent data: the same chain gives α₁ of the inner parts, which is measured from spectra. After R-203 the directions of the s remainder and of α₁ (uncoupled) agree in all four alkali atoms: Na 3s is too shallow (1.007) and α₁ of Na⁺ is low (0.83 against 1.00); Cs 6s is too deep (0.987) and α₁ of Cs⁺ is high (17.2 against 15.6–15.8); K and Rb are in between. If the chain brings α₁ to the measured values, s should move towards 1 from both sides, with nothing fitted.
+7. **Open.** Beyond the chain, the outer electron and the shifted inner one interact repeatedly (ladder), and the outer loop is not recomputed. Officially points 2–5 are the screened Coulomb interaction (random-phase approximation), exchange in it (time-dependent Hartree–Fock) and the particle–hole interaction; the W explanation is a chain of shifts of one inner part, an electron not acting on itself, and the pair "shifted loop + empty place". The count goes in two steps: first α₁ with the chain, against measured values; then the second order with W instead of 1/r₁₂.
+
 ## What is W's own here
 
 - The level number is an integer because the atom closes at every step (A-154).
@@ -201,7 +210,7 @@ The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this i
 - The Lamb shift and the residual 3·10⁻⁵ in the hyperfine ratio.
 - Why a closed inner part carries no moment.
 - Exceptions to the filling order (Cr, Cu, Pd); the seventh period.
-- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (V-521, candidate). Counted (V-522): right outside the inner part, too much inside it. The delay inside is derived as a joint shift of a pair with two frequency mismatches (V-523, candidate) and counted (V-524): the s remainder is closed (mean −0.010), places 11 of 12. Open: screening, which d and f still need (3–30 % too deep), and La²⁺.
+- In many-electron atoms: exchange (V-518) and the form of continuations (V-519) now have W readings, both candidates; the speed correction near the nucleus is counted (V-520: mean s ratio minus 1 down to 0.068); the remainder, largest in neutral atoms, is the inner part adjusting to the outer electron (V-521, candidate). Counted (V-522): right outside the inner part, too much inside it. The delay inside is derived as a joint shift of a pair with two frequency mismatches (V-523, candidate) and counted (V-524): the s remainder is closed (mean −0.010), places 11 of 12. Screening, which d and f still need (3–30 % too deep), is derived as a chain of shifts of one inner part (V-525, candidate), not yet counted; La²⁺ is open.
 
 ## Programs
 
