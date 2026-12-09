@@ -28,7 +28,7 @@ This file translates the matrix records from 6–8 December on the atom: the ele
 | 8 | Magnetic factors 2, 2/3, 4/3 | V-510, R-191 | candidate |
 | 9 | Periods 2, 8, 8, 18, 18, 32 from the order "k + ℓ, then k" | V-511, R-192 | candidate |
 | 10 | Depth is set by ℓ; the S loop is at the proton once per transition; hyperfine 1S/2S = 8 | V-512, R-193 | candidate |
-| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-517 | computed; not yet passing |
+| 11 | Many-electron atoms: where the outer electron sits | V-513 … V-518 | computed; not yet passing |
 
 ## 1. The electron and the atom as single systems
 
@@ -125,6 +125,15 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 3. So what was missing both in W loops (V-514, V-515) and in the wave without exchange (V-516) is exchange. In official theory, electrons of the same direction (spin) avoid each other, so the outer electron is repelled less by inner electrons of its own direction and sits deeper.
 4. **Open.** What stands in place of exchange in W: how a loop feels other loops of the same direction. This needs a postulate; it is not derived in W. The remaining 5–18 % of s depth is the inner part adjusting to the outer electron and, in heavy atoms, high-speed corrections near the nucleus; neither is included.
 
+**V-518 (candidate; from A-03, resting on V-38 and V-436; author: «derive it from A-03», 9 December).** Two loops of the same direction do not pass through one cell at one step.
+1. Two electrons of the same direction are indistinguishable (A-31): "the first at x₁, the second at x₂" and the swapped arrangement are one arrangement with one weight.
+2. The sign. A swap is an exchange, and an exchange is a shift by half a cycle, e^{iπ} = −1 (V-40, from A-03). For distant electrons a swap is a rotation by 2π (V-38, candidate), and after one cycle the orientation does not return (the 2:1 rule, A-08), again −1. So the sum of the pair's continuations changes sign: Σ(x₂, x₁) = −Σ(x₁, x₂).
+3. In one cell at one step Σ = −Σ, so Σ = 0. Where Σ = 0, the continuations demand opposite sides from one act, a contradiction (A-03: the side is a property of the act; V-436). The one consistent path (A-42) does not lead there.
+4. Σ changes smoothly, over λ = h/p, so near coincidence it is small too: the weight |Σ|² grows as the square of the distance. Electrons of the same direction avoid each other over the size of the loop, not one cell. This is what official theory calls exchange. Electrons of different directions are not limited.
+5. Two electrons of the same direction on one loop (one state) would give Σ = 0 everywhere. So one state holds at most one electron of each direction, two in all: the rule "one place, one state" (V-508, V-511) now has a basis in A-03.
+6. A photon has no particle closure and no 2:1 rule (A-19), so a swap does not change the sign, and any number of photons can share a state (V-477).
+7. R-200 used the simplest Σ that obeys point 2 (the swapped product of single-electron loops), so its exchange term is point 4, not something added from outside. Its result (12 of 12, 58 % of the s shortfall removed) is what points 2–4 give, on one condition: the single-electron continuations in the field are taken from the wave (bridge). **Open:** the remaining 5–18 % of s depth.
+
 ## What is W's own here
 
 - The level number is an integer because the atom closes at every step (A-154).
@@ -140,7 +149,7 @@ The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this i
 - The Lamb shift and the residual 3·10⁻⁵ in the hyperfine ratio.
 - Why a closed inner part carries no moment.
 - Exceptions to the filling order (Cr, Cu, Pd); the seventh period.
-- In many-electron atoms, what W has in place of exchange: how a loop feels other loops of the same direction (V-516, V-517).
+- In many-electron atoms: exchange now has a W reading (V-518, candidate); the single-electron continuations in the field are still taken from the wave, and the remaining 5–18 % of s depth is not counted.
 
 ## Programs
 
