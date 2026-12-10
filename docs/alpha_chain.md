@@ -378,3 +378,18 @@ The α calculation done wholly on one arrangement does not pass.
 2. Planes of figure-eights: q₀ = 0.0675, 1/α ≈ 290.
 3. The earlier 137.28 (+1.9σ) comes only with the continuous logarithm at the step.
 4. **Open.** The reading "D/a is a length, not a number of transitions" would give 136.98 (−0.4σ) from the second layer. But it conflicts with A-151 and V-491 and relies on skipping the first layer, which does not follow from the postulates, so it is not counted as a pass. Not derived: the edge at the step, the surface of the form, "the remainder is q₀".
+
+## Audit collisions 5–7 (11 December)
+
+The core audit (X-15) found seven collisions; 1–4 were handled on 4 December (V-481, V-482, V-484, V-485). On 11 December the remaining three were analysed.
+
+### V-539 · candidate (collision 5: A-03, A-80 vs A-06)
+Inside one step the circle and the diameter are not lengths but counts of transitions (V-491, V-492 item 2). The exchange path is one step (A-03), the diameter is the distance between the partners (A-80), and the partners are neighbours one transition apart (A-06, A-150, A-151). So path : diameter = 1 : 1 at one step; A-67 allows this (π at small distances is a rational fraction), and the continuous π (a diameter of 1/π step) does not apply at one step. Under the reading "each point goes half of the circle" the count is 2 : 1, also rational. Branch (a) of V-486 (diameter a/π) drops out; branch (c), the author's choice (diameter = step), agrees. The step is still not chosen by α: the continuous logarithm at the step is not valid (V-490), and with the layers counted on one arrangement even the old step fails (best +4.9σ, V-498); the smaller step of (c) adds about +1 more to 1/α. **Open:** the edge at the step, the surface of the form, "the remainder is q₀", and a revision of V-271 (its diameter a/π uses the continuous π). This is now an open question of counting, not a collision of postulates.
+
+### V-538 · candidate (collision 6: A-142 vs counter-propagating light)
+A-142 is about photons from "zero" on their circle: they leave "zero" and return to it, and a head-on hit happens only in "zero" (A-125). After the first circle every point is defined in all directions (A-124), and a photon's step is an exchange with a point of the medium (A-19, V-479) in one of these directions. The direction is set by the act of birth: in "zero" by the axis of the head-on hit, at a form by its act (emission; re-emission when meeting a form, V-465 item 2). Reflected light is a new photon born by the mirror, not a photon from "zero" turning on its circle, so counter-propagating photons from forms do not conflict with A-142. Weak point: "at a form the direction is any" is not written in the postulates; it rests on A-124 (no privileged direction without a cause).
+
+### V-537 · derived (collision 7: V-159 vs V-211)
+V-159 said "inside a particle there are only repeats"; V-211 said "almost all acts of a form are new pairs". The points of a form change every tick (A-13, A-58, V-197) and each makes one act per tick (A-43); a repeat is an exchange of the same pair inside a closed form (A-41). Mass is closures (repeats) per own tick (V-141), and for the electron one closure falls on at least 3.7·10⁸ ticks (V-211). So repeats are a small share of the acts, and the rest are new pairs; if every act were a repeat, a closure would happen every tick, which is saturation with no step (A-43). V-159 was corrected at the source (old text kept in the matrix); its conclusion about the tick and black holes (all acts repeats, so no tick) stands. This also fits V-476: repeats per cell scale with mass, not with the number of points.
+
+X-15: all seven collisions are now analysed; closing X-15 is the author's decision.
