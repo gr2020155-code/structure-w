@@ -1,6 +1,6 @@
 # The cosmology chain: matrix records in English
 
-27 November 2026, updated 28 November 2026 · Theory: Hrachya Danielyan
+27 November 2026, updated 11 December 2026 · Theory: Hrachya Danielyan
 
 This file translates the matrix records on cosmology: redshift without expansion, the law of link density, the relic (CMB) spots, the share of mass, the Hubble tension, antimatter, the 10¹²⁰ problem and the age test. It is a reading aid. The authoritative text is the Russian matrix [`system/matrix.json`](../system/matrix.json); if the two differ, the matrix is right.
 
@@ -178,6 +178,16 @@ Item 7 (Hubble tension), corrected on 27.11: officially it is a conflict of the 
 
 **V-402 (candidate; rests on V-317).** The law of N from the postulates: N is constant. N is not a local quantity; it is set by the order of the single trajectory of the whole (V-247, A-14). By the main path V-317 (b) N is set by the total number of points, constant by A-91 — so N was the same at recombination (in agreement with lunar ranging, D-62). V-401 does not follow from the postulates; it would need a new postulate. The only thing that changes with time in W is the state of the trajectory (saturation, V-154, A-41); if N depended on saturation, repetitions would grow and masses would increase — lighter in the past, the opposite sign. From the present postulates "another medium at recombination" is not derived.
 
+**Update of 11 December (V-532 … V-536, candidates).** The author pointed out that W has no hot Big Bang, so the plasma picture borrowed for the relic must be re-derived from W's own start. Findings:
+
+1. **Light and matter before decoupling are not one whole** (A-107: a whole is parts that close together; scattering is an exchange, A-19). The mix behaves as a sum to about 10⁻⁶ (V-532).
+2. **The mix exists from the birth of matter.** Forms are born from colliding photons, and light keeps overtaking them (A-131, A-134); helium, deuterium and radio bursts show our matter was in the mix by nucleosynthesis (1 + z ≈ 4·10⁸). The sound ruler starts when irregularities appear, not when the mix appears (V-533).
+3. **The author: irregularities appear together with matter** (first a background level of mass and energy, then neutrons from photons). So sound runs from the birth of matter and the ruler is the official one (V-534). A late start of sound (1 + z ≈ 2.6·10⁴, found backwards from the answer) is excluded.
+4. **Different speeds of light and matter** do not change the ruler: it is counted in the mix itself; inside the mix scattering locks matter to light (10⁻¹¹ s at nucleosynthesis, ~3000 years at decoupling); a constant motion of the whole mix relative to "zero" cancels (V-535).
+5. **The atom at recombination is the same** as today: α (V-400), masses (V-402), the binding through the medium with factor 1 (V-507); a smooth dependence on the medium is excluded by quasars by a factor of thousands (V-536).
+
+So the early side in W matches the official one: this is an ordinary state (A-114), where W may coincide with official science. X-13 stays open as a mismatch of two rulers at the same distances (V-393).
+
 ### Antimatter, the 10¹²⁰ problem and the age
 
 **A-108, consequences to check (not recorded as statements).** There is no boundary between matter and antimatter in our half, so no annihilation gamma rays from such boundaries. There should be no primordial antimatter (antihelium nuclei) in cosmic rays. There is no matter–antimatter asymmetry in the whole: the two halves are the same points. Checked against data, not recorded: ALPHA-g (2023), antihydrogen falls down with about g; BASE, p and p̄ have the same charge-to-mass ratio. Open: gravity between the halves (they touch only at "zero", where there is a passage, not a meeting).
@@ -207,7 +217,7 @@ Item 7 (Hubble tension), corrected on 27.11: officially it is a conflict of the 
 - **Antimatter (A-108):** the other half of the torus; no primordial antimatter and no annihilation boundaries expected.
 - **10¹²⁰ (V-423):** read as background over difference, T² in ticks; an order-of-magnitude match, not a strict count.
 - **Constant share ≈ 0.7:** not yet derived; T₀·g₀ = 1 is rejected by raw data (V-424).
-- **Open:** X-13. Possible routes: a new postulate about N; the full spectrum with other masses (CLASS); the calibrator sample. Also open: the neutrino share of light in W; why the pre-material links are ~6.3 times the figure-eights; their distribution in galaxies (rotation curves, lensing) was not tested.
+- **Open:** X-13; since 11.12 the early side (mix, start of sound, atom) is shown to match the official one (V-532 … V-536). Possible routes: a new postulate about N; the full spectrum with other masses (CLASS); the calibrator sample. Also open: the neutrino share of light in W; why the pre-material links are ~6.3 times the figure-eights; their distribution in galaxies (rotation curves, lensing) was not tested.
 
 ## Programs
 

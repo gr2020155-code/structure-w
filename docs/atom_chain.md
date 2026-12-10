@@ -21,7 +21,7 @@ This file translates the matrix records from 6–10 December on the atom: the el
 | 1 | Electron spin ħ/2: inertia is split equally because there is no privileged choice | A-152, A-153, V-499 | derived |
 | 2 | "Far from the proton" is not defined inside the atom | V-502 | derived |
 | 3 | Level number k is an integer number of lagging cycles per transition | V-503 | candidate |
-| 4 | A level is one figure-eight with k lagging cycles: E = −13.6/k² eV, size k²·a₀ | V-506, R-187, X-16 | candidate |
+| 4 | A level is one figure-eight with k lagging cycles: E = −13.6/k² eV, size k²·a₀ | V-506, R-187; X-16 resolved 11.12 | candidate |
 | 5 | The binding lies wholly in the medium around the atom | V-507, R-188 | derived |
 | 6 | Places per level 2, 8, 18, 32 and the fine structure of level 2 | V-508, R-189 | candidate |
 | 7 | The electron's own half is subtracted: J = L − ½ | V-509, R-190 | candidate |
@@ -55,7 +55,7 @@ This file translates the matrix records from 6–10 December on the atom: the el
 
 **V-503 (candidate).** After a transition the system is in the same state (A-02, A-154). So the lag per transition is an integer number of cycles k; a fraction would leave a different state. k = 0 is no binding; k = 1 is the ground state.
 
-**V-504 (contradiction) and X-16.** The reading "level n = n figure-eights with a loop of size a₀" gives the hydrogen lines, but its largest loop moment is μ_B/n. The Zeeman data (D-118) need μ_B already at n = 2. This reading is withdrawn.
+**V-504 (withdrawn, S-40) and X-16 (resolved).** The reading "level n = n figure-eights with a loop of size a₀" gives the hydrogen lines, but its largest loop moment is μ_B/n. The Zeeman data (D-118) need μ_B already at n = 2. This reading is withdrawn: on 11 December the author closed X-16, and V-504 became the withdrawn record S-40, replaced by V-506. The replacement keeps the same energy (β = α/k) and gives the loop moment up to kμ_B with the unit μ_B on every level; the fine structure, the places 2, 8, 18, 32, the magnetic factors and the many-electron atoms were all checked on this basis.
 
 **V-506 (candidate; R-187).** A level is one figure-eight with k lagging cycles.
 1. **Derived** (under V-12). From the equations of V-170: β·A/R_e = k.
