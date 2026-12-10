@@ -1,8 +1,8 @@
 # The atom chain: levels, places and periods
 
-8 December 2026 · Theory: Hrachya Danielyan
+10 December 2026 · Theory: Hrachya Danielyan
 
-This file translates the matrix records from 6–8 December on the atom: the electron's spin, hydrogen levels, the places on a level, the fine structure, the magnetic factors, the periods of the table and the first attempts at many-electron atoms. It is a reading aid. The authoritative text is the Russian matrix [`system/matrix.json`](../system/matrix.json). If the two differ, the matrix is right. How to read IDs and statuses, and the data and fit rules: see [`particles_chain.md`](particles_chain.md).
+This file translates the matrix records from 6–10 December on the atom: the electron's spin, hydrogen levels, the places on a level, the fine structure, the magnetic factors, the periods of the table and many-electron atoms with one outer electron. It is a reading aid. The authoritative text is the Russian matrix [`system/matrix.json`](../system/matrix.json). If the two differ, the matrix is right. How to read IDs and statuses, and the data and fit rules: see [`particles_chain.md`](particles_chain.md).
 
 **One more rule (author, 8 December, A-157).** Deriving in W what official science has already derived is good: the explanations differ. Official science can be locally right, and this is proven; its theories fail at boundary states and in explanations. So when a W result repeats an official one (Bohr, Sommerfeld, Dirac, Landé, Madelung), this is a plus, not an objection. What must be checked is whether the W explanation stands on the postulates.
 
@@ -214,8 +214,9 @@ The test: 12 atoms and ions with a closed inner part and one electron outside (D
 - The magnetic factors come from two motions of one charge and rotation around J with no privileged direction (V-510).
 - Depth is set by ℓ, and the S loop meets the proton once per transition, which gives the hyperfine ratio 8 (V-512).
 - Exchange is the sign of a swap of two same-direction electrons, a half-cycle shift from A-03 (V-518); the wave is the continuations of loops, and loops are its rays (V-519).
+- Many-electron atoms: the atom is one whole, not a sum (A-107). From this, in order: the inner part adjusts to the outer electron with a delay, as a joint shift of a pair (V-521, V-523); screening is a chain of shifts of one inner part, in which an electron does not act on itself (V-525); the speed correction applies to every loop (V-528); the outer loop and the inner part rebuild together (V-530). Officially these are Hartree–Fock, the random-phase approximation, Brueckner orbitals and the relativistic correction to correlation, derived as terms of a perturbation series; in W each has a physical reason, and the order of the steps follows from it. All are candidates; their counts are V-522 … V-531.
 
-The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this is a plus. All agreements were found with the answer known, so they are candidates.
+The numbers repeat Bohr, Sommerfeld, Dirac, Landé and Madelung. By A-157 this is a plus. All agreements were found with the answer known, so they are candidates. For many-electron atoms (V-520 … V-531) the rules and expectation of every count were committed before the run; the data were known.
 
 ## Open
 

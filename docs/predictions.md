@@ -79,7 +79,7 @@ Details: [`alpha_chain.md`](alpha_chain.md) (section "Discreteness at the step")
 
 **The α value depends on the count at the step (V-490, V-498).** 137.280 holds only with a continuous logarithm at the step. Counted by points on one discrete arrangement, the chain gives 137.67 (+4.9σ). Until the count of the first layers is derived, the step a = 2π·l_P is not chosen by α data.
 
-**Atoms: no new predictions.** The chain reproduces known results with W explanations; all were found with the answer known.
+**Atoms: no new predictions.** The chain reproduces known results with W explanations; all were found with the answer known. For many-electron atoms the rules and expectation of each count were committed before the run, but the data were known.
 
 | Result | Structure W | Data | Record |
 | --- | --- | --- | --- |
@@ -90,9 +90,14 @@ Details: [`alpha_chain.md`](alpha_chain.md) (section "Discreteness at the step")
 | Magnetic factors S1/2, P1/2, P3/2 | 2, 2/3, 4/3 | Na, Rb, Cs to 0.13 % | V-510 |
 | Periods of the table | 2, 8, 8, 18, 18, 32 | 2, 8, 8, 18, 18, 32 | V-511 |
 | Hyperfine ratio 1S/2S | 8 | 7.99972 | V-512 |
-| Outer place in 12 one-electron atoms and ions | 8–9 of 12 (W loops); 12 of 12 with official exchange (model bridge) | — | V-514, V-515, V-517 |
+| Lowest place of the outer electron, 12 atoms and ions | 12 of 12 | 12 of 12 (NIST) | V-529, V-531 |
+| Depth of the outer electron, s, 13 atoms and ions | within 0.3 % (mean 0.16 %) | NIST levels | V-531 |
+| Depth, d and f, 11 places | within 2.2 % (mean 1.0 %) | NIST levels | V-531 |
+| Depth, p, 13 places | within 0.7 %, except Ce³⁺ 6p (4.8 %) | NIST levels | V-531 |
+| Ionization energy, 13 atoms and ions | within 0.6 % | NIST levels | V-531 |
+| Polarizability of the inner parts, 5 ions | 1.4 % from measured on average | measured from Rydberg levels | V-529 |
 
-Not described yet: the Lamb shift, the residual 3·10⁻⁵ in the hyperfine ratio, the exceptions to the filling order (Cr, Cu, Pd), and what W has in place of exchange in many-electron atoms.
+Not described yet: the Lamb shift, the residual 3·10⁻⁵ in the hyperfine ratio, the exceptions to the filling order (Cr, Cu, Pd), atoms with two or more outer electrons, and the place Ce³⁺ 6p.
 
 ## Weak points
 
