@@ -188,6 +188,8 @@ Item 7 (Hubble tension), corrected on 27.11: officially it is a conflict of the 
 
 So the early side in W matches the official one: this is an ordinary state (A-114), where W may coincide with official science. X-13 stays open as a mismatch of two rulers at the same distances (V-393).
 
+**Conditions, and the epoch between nucleosynthesis and decoupling (V-540, V-541, R-208).** X-13 closes if and only if (A) the W sound ruler is shorter (137.9 Mpc at h = 0.735), (B) the candle scale is shifted (0.153 mag), or (C) distances by angle and by flux relate differently (V-540, open). For (A) the last open routes were an extra share between nucleosynthesis and decoupling and a slower sound. By the postulates nothing appears or disappears in that epoch: one growth rule from the start (A-146); "zero" is in its last stage, pulsation every tick, before nucleosynthesis (A-129, A-143); closed links disappear only in black holes (A-112), absent in the smooth medium (V-471); light has nowhere to go (A-145), and the stream from "zero" is limited by the black-body spectrum to ~10⁻⁴ (D-103). What can appear (new figure-eights, pre-matter) appears later, so it lengthens the ruler. Light pressure is ρ/3 (A-104); extra inertia on light would need +42 % (h = 0.735) or +21 % (h = 0.710) over deuterium and fails the relic spectrum (χ² 6330 and 1794 on 213, R-208). So the W sound ruler is not shorter than the official one (147.7 Mpc), and the sound side gives h ≤ ~0.69; left are (B) and (C), for which W has no mechanism (V-541, candidate).
+
 ### Antimatter, the 10¹²⁰ problem and the age
 
 **A-108, consequences to check (not recorded as statements).** There is no boundary between matter and antimatter in our half, so no annihilation gamma rays from such boundaries. There should be no primordial antimatter (antihelium nuclei) in cosmic rays. There is no matter–antimatter asymmetry in the whole: the two halves are the same points. Checked against data, not recorded: ALPHA-g (2023), antihydrogen falls down with about g; BASE, p and p̄ have the same charge-to-mass ratio. Open: gravity between the halves (they touch only at "zero", where there is a passage, not a meeting).
@@ -217,7 +219,7 @@ So the early side in W matches the official one: this is an ordinary state (A-11
 - **Antimatter (A-108):** the other half of the torus; no primordial antimatter and no annihilation boundaries expected.
 - **10¹²⁰ (V-423):** read as background over difference, T² in ticks; an order-of-magnitude match, not a strict count.
 - **Constant share ≈ 0.7:** not yet derived; T₀·g₀ = 1 is rejected by raw data (V-424).
-- **Open:** X-13; since 11.12 the early side (mix, start of sound, atom) is shown to match the official one (V-532 … V-536). Possible routes: a new postulate about N; the full spectrum with other masses (CLASS); the calibrator sample. Also open: the neutrino share of light in W; why the pre-material links are ~6.3 times the figure-eights; their distribution in galaxies (rotation curves, lensing) was not tested.
+- **Open:** X-13; since 11.12 the early side (mix, start of sound, atom) is shown to match the official one (V-532 … V-536). Since 11.12 the sound side is closed by the postulates and the spectrum (V-541, R-208); left are the candle scale and the flux–angle relation (V-540). Also open: the neutrino share of light in W; why the pre-material links are ~6.3 times the figure-eights; their distribution in galaxies (rotation curves, lensing) was not tested.
 
 ## Programs
 

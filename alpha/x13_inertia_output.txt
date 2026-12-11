@@ -1,0 +1,6 @@
+Planck BestFit column, same diagonal errors: chi2 = 200.8
+I1: h = 0.7354, f = 0: 100 theta* = 1.07536
+I2: h = 0.7100, f = 0: 100 theta* = 1.05786
+H: h = 0.6867, f = +0.0000, Obh2 = 0.02235, Och2 = 0.11771, 100 theta* = 1.04110, z* = 1089.7, zdrag = 1059.7, r_d = 147.73 Mpc (+0.00% vs H), r_d*h = 101.45 Mpc; best ns = 0.9711, As = 2.087e-09; chi2 = 239.2 / 213 (TT 83.0, TE 81.8, EE 74.5; TT tail l>1000 49.7 / 51), prob 1.05e-01 -> PASS
+I1: h = 0.7354, f = +0.4210, Obh2 = 0.03176, Och2 = 0.12886, 100 theta* = 1.04110, z* = 1082.0, zdrag = 1079.4, r_d = 135.72 Mpc (-8.13% vs H), r_d*h = 99.81 Mpc; best ns = 0.9697, As = 2.198e-09; chi2 = 6330.3 / 213 (TT 3145.2, TE 2040.9, EE 1144.2; TT tail l>1000 1041.9 / 51), prob 0.00e+00 -> FAIL
+I2: h = 0.7100, f = +0.2055, Obh2 = 0.02694, Och2 = 0.12277, 100 theta* = 1.04110, z* = 1085.3, zdrag = 1070.0, r_d = 141.61 Mpc (-4.15% vs H), r_d*h = 100.54 Mpc; best ns = 0.9579, As = 2.147e-09; chi2 = 1794.1 / 213 (TT 886.2, TE 579.5, EE 328.5; TT tail l>1000 314.7 / 51), prob 8.73e-248 -> FAIL
