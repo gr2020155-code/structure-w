@@ -1,0 +1,23 @@
+points 2696, galaxies 147
+T1: full background 4 pi G rho_m c/H0 = 2.965e-10 m/s^2
+  g_bg = 0.00e+00: a0 = 1.441e-10, rms 0.1368
+  g_bg = 1.00e-13: a0 = 1.445e-10, rms 0.1368
+  g_bg = 3.00e-13: a0 = 1.451e-10, rms 0.1367
+  g_bg = 1.00e-12: a0 = 1.475e-10, rms 0.1363
+  g_bg = 3.00e-12: a0 = 1.542e-10, rms 0.1355
+  g_bg = 1.00e-11: a0 = 1.783e-10, rms 0.1338
+  g_bg = 3.00e-11: a0 = 2.468e-10, rms 0.1357
+  g_bg = 1.00e-10: a0 = 4.697e-10, rms 0.1550
+  g_bg = 2.96e-10: a0 = 1.021e-09, rms 0.1885
+  upper limit g_bg (rms <= rms0 + 0.01): 6.01e-11 m/s^2 -> gathering radius R = 886.7 Mpc
+  verdict (a): rejected (rms full 0.1885 vs 0.1368)
+T2: доматерия in galaxies, flat component g_d = F V_bar,last^2 / R
+  F = 0.00: a0 = 1.441e-10, rms 0.1368
+  F = 0.25: a0 = 1.071e-10, rms 0.1394
+  F = 0.50: a0 = 8.360e-11, rms 0.1440
+  F = 1.00: a0 = 5.487e-11, rms 0.1553
+  F = 2.00: a0 = 2.778e-11, rms 0.1889
+  F = 4.00: a0 = 9.865e-12, rms 0.2816
+  F = 6.30: a0 = 4.803e-12, rms 0.3904
+  best F = 0.025 (rms 0.1367); largest F with rms <= min + 0.01: 0.625
+  verdict: доматерия at cosmic ratio (F = 6.3) excluded under law E
