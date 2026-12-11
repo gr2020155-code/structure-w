@@ -1,0 +1,12 @@
+2696 points, 147 galaxies; baseline g_ext = 0: n_min = 5.998, chi2_nu = 18.30
+  g_ext = 0.00e+00: Delta6 =        0.0, Delta2pi =       17.0; n_min = 5.998 (Delta at n_min      0.0)
+  g_ext = 1.00e-12: Delta6 =      -89.8, Delta2pi =      -53.0; n_min = 5.826 (Delta at n_min    -95.8)
+  g_ext = 3.00e-12: Delta6 =     -206.0, Delta2pi =     -132.8; n_min = 5.505 (Delta at n_min   -262.5)
+  g_ext = 1.00e-11: Delta6 =     -125.0, Delta2pi =       82.9; n_min = 4.601 (Delta at n_min   -642.3)
+  g_ext = 3.00e-11: Delta6 =     3080.5, Delta2pi =     3712.5; n_min = 3.016 (Delta at n_min   -927.3)
+  g_ext = 6.00e-11: Delta6 =    10830.0, Delta2pi =    11879.8; n_min = 1.902 (Delta at n_min   -776.1)
+  g_ext = 1.00e-10: Delta6 =    20549.7, Delta2pi =    21787.9; n_min = 1.237 (Delta at n_min   -445.8)
+  g_ext = 2.87e-10: Delta6 =    41814.8, Delta2pi =    42473.7; n_min = 0.528 (Delta at n_min   1198.7)
+verdict full count (2.87e-10): rejected
+allowed external count at n = 6 (Delta6 <= 25): up to 1.05e-11 m/s^2
+data ask for an external count (some Delta6 < -25): yes
