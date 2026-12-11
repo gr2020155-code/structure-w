@@ -1,0 +1,10 @@
+O main          : 2696 points, 147 galaxies; k_min = 5.990, chi2_nu = 18.30; Delta(6) = 0.2, Delta(2pi) = 17.1, diff (2pi-6) = +16.9
+B bulge=disk    : 2696 points, 147 galaxies; k_min = 6.095, chi2_nu = 17.51; Delta(6) = 3.4, Delta(2pi) = 8.3, diff (2pi-6) = +4.9
+G gas x1.4/1.33 : 2696 points, 147 galaxies; k_min = 6.140, chi2_nu = 18.88; Delta(6) = 3.6, Delta(2pi) = 5.1, diff (2pi-6) = +1.5
+N inc>=45       : 2367 points, 125 galaxies; k_min = 6.119, chi2_nu = 19.46; Delta(6) = 4.3, Delta(2pi) = 3.0, diff (2pi-6) = -1.2
+K Q=1           : 1804 points, 92 galaxies; k_min = 6.635, chi2_nu = 15.13; Delta(6) = 58.2, Delta(2pi) = 18.8, diff (2pi-6) = -39.4
+Sh floor 3%     : 2696 points, 147 galaxies; k_min = 6.226, chi2_nu = 4.83; Delta(6) = 6.3, Delta(2pi) = 0.4, diff (2pi-6) = -5.9
+S no prior      : 2696 points, 147 galaxies; k_min = 5.990, chi2_nu = 18.03; Delta(6) = 0.2, Delta(2pi) = 17.3, diff (2pi-6) = +17.1
+R scale 68.5    : 2696 points, 147 galaxies; k_min = 5.974, chi2_nu = 18.43; Delta(6) = 0.4, Delta(2pi) = 16.5, diff (2pi-6) = +16.1
+k_min across variants: 5.974..6.635
+verdict: not distinguished by the data
