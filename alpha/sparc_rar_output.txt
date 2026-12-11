@@ -1,0 +1,17 @@
+Table1: 175 galaxies; Table2: 3391 points, 175 galaxies
+selected: 2696 points, 147 galaxies; points with g_bar <= 0 (dropped from M3): 0
+M1: g_obs/g_bar at last point: median 4.29, quartiles 3.20-6.03, share > 1.5: 99.3% of 147
+    outer-half slope dlnV/dlnR (127 galaxies): V_obs median +0.068, V_bar median -0.194
+M2 (123 galaxies with V_flat): slope direct 3.48, inverse 3.75, orthogonal 3.73; vertical rms about direct fit 0.226 dex, about orthogonal 0.233 dex
+M3 main: 2696 points, 147 galaxies; a0 = 1.161e-10 m/s^2, rms 0.133 dex; pure Newton rms 0.514 dex
+    log g_bar [-12.5, -12.0): n =    4, median log(g_obs/g_bar) = +1.009, rms 0.118
+    log g_bar [-12.0, -11.5): n =  151, median log(g_obs/g_bar) = +0.894, rms 0.194
+    log g_bar [-11.5, -11.0): n =  684, median log(g_obs/g_bar) = +0.676, rms 0.148
+    log g_bar [-11.0, -10.5): n =  612, median log(g_obs/g_bar) = +0.493, rms 0.138
+    log g_bar [-10.5, -10.0): n =  549, median log(g_obs/g_bar) = +0.303, rms 0.135
+    log g_bar [-10.0, -9.5): n =  384, median log(g_obs/g_bar) = +0.185, rms 0.140
+    log g_bar [-9.5, -9.0): n =  232, median log(g_obs/g_bar) = +0.052, rms 0.114
+    log g_bar [-9.0, -8.5): n =   70, median log(g_obs/g_bar) = +0.006, rms 0.085
+M3 variant V (Hubble-flow D x 73/68.5): 2696 points, 147 galaxies; a0 = 1.056e-10 m/s^2, rms 0.132 dex; pure Newton rms 0.502 dex
+info (not a test): c*H0/2pi at h = 0.685: 1.059e-10 m/s^2
+info (not a test): c*H0/2pi at h = 0.735: 1.137e-10 m/s^2

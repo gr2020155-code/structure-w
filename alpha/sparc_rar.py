@@ -17,16 +17,15 @@ def data_lines(path):
 def fw(s, a, b):  # bytes a..b, 1-based inclusive
     return s[a - 1:b].strip()
 
+# fix after the first run (disclosed): the byte positions in the Table1 header do not match the file; both tables are read by whitespace
 T1 = {}
 for s in data_lines(f'{d}/SPARC_Lelli2016c.mrt'):
-    s = s.ljust(113)
-    T1[fw(s, 1, 11)] = dict(D=float(fw(s, 14, 19)), fD=int(fw(s, 25, 26)), Inc=float(fw(s, 27, 30)), L=float(fw(s, 35, 41)),
-                            MHI=float(fw(s, 75, 81)), Vf=float(fw(s, 87, 91)), eVf=float(fw(s, 92, 96)), Q=int(fw(s, 97, 99)))
+    t = s.split(); assert len(t) == 19, s
+    T1[t[0]] = dict(D=float(t[2]), fD=int(t[4]), Inc=float(t[5]), L=float(t[7]), MHI=float(t[13]), Vf=float(t[15]), eVf=float(t[16]), Q=int(t[17]))
 rows = []
 for s in data_lines(f'{d}/MassModels_Lelli2016c.mrt'):
-    s = s.ljust(76)
-    rows.append((fw(s, 1, 11), float(fw(s, 13, 18)), float(fw(s, 20, 25)), float(fw(s, 27, 32)), float(fw(s, 34, 38)),
-                 float(fw(s, 40, 45)), float(fw(s, 47, 52)), float(fw(s, 54, 59))))
+    t = s.split(); assert len(t) == 10, s
+    rows.append((t[0],) + tuple(float(x) for x in t[1:8]))
 print(f'Table1: {len(T1)} galaxies; Table2: {len(rows)} points, {len(set(r[0] for r in rows))} galaxies')
 
 def sel_gal(g): return T1[g]['Q'] <= 2 and T1[g]['Inc'] >= 30.0
