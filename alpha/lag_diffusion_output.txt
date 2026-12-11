@@ -1,0 +1,11 @@
+points 2696
+K1 E: a0 = 1.441e-10 m/s^2 (a*/a0 = 4.62), rms 0.1368 dex
+K1 S: a0 = 1.133e-10 m/s^2 (a*/a0 = 5.87), rms 0.1327 dex
+K1 M: a0 = 1.161e-10 m/s^2 (a*/a0 = 5.73), rms 0.1327 dex
+K1 N: rms 0.5144 dex
+K2 E: at a0 = a* = 6.655e-10: rms 0.3143; at a*/2pi = 1.059e-10: rms 0.1465
+K2 S: at a0 = a* = 6.655e-10: rms 0.3343; at a*/2pi = 1.059e-10: rms 0.1331
+K3 Earth: a_N = 5.931e-03; S extra = 1.133e-10 m/s^2; E extra/a_N ~ 10^(-1.787e+07)
+K3 Saturn: a_N = 6.521e-05; S extra = 1.133e-10 m/s^2; E extra/a_N ~ 10^(-1.965e+05)
+K0 background as mass at 30 kpc: matter (0.297) 6.77e-16, constant term (0.703) 3.21e-15 m/s^2; ratio to a0_E 2.7e-05
+verdict: E galaxies passes; E Solar System passes; S Solar System rejected; a0 = a* not confirmed
