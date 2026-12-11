@@ -1,0 +1,10 @@
+scale (73), prior: k_min = 6.04 (a0 = 1.183e-10), chi2_min = 46633.5, chi2_nu = 18.30, median Ups 0.54; 3: Delta 3499.4 (Ups 0.30); pi: Delta 3038.1 (Ups 0.32); 2pi: Delta 16.6 (Ups 0.55)
+scale (73), free: k_min = 6.04 (a0 = 1.183e-10), chi2_min = 45942.3, chi2_nu = 18.03, median Ups 0.55; 3: Delta 3525.3 (Ups 0.27); pi: Delta 3059.7 (Ups 0.28); 2pi: Delta 16.8 (Ups 0.56)
+scale (68.5), prior: k_min = 6.04 (a0 = 1.102e-10), chi2_min = 46985.4, chi2_nu = 18.44, median Ups 0.54; 3: Delta 3478.9 (Ups 0.30); pi: Delta 3011.3 (Ups 0.32); 2pi: Delta 15.1 (Ups 0.54)
+scale (68.5), free: k_min = 6.04 (a0 = 1.102e-10), chi2_min = 46281.4, chi2_nu = 18.16, median Ups 0.54; 3: Delta 3506.4 (Ups 0.29); pi: Delta 3034.1 (Ups 0.30); 2pi: Delta 15.2 (Ups 0.54)
+criterion: excluded if Delta > 25; preferred if Delta difference > 10
+  ('73', 'prior'): excluded ['3', 'pi']; preferred 2pi over 3
+  ('73', 'free'): excluded ['3', 'pi']; preferred 2pi over 3
+  ('68.5', 'prior'): excluded ['3', 'pi']; preferred 2pi over 3
+  ('68.5', 'free'): excluded ['3', 'pi']; preferred 2pi over 3
+verdict counted: yes (all four agree)
