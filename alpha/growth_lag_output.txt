@@ -1,0 +1,7 @@
+points 2696, galaxies 147; points with delta_bar <= 0: 0
+M1: rms of E about the median of 20 equal bins: by g_bar 0.133, by delta_bar 0.173, by delta_obs 0.211 dex; ratio min(delta)/g_bar = 1.30
+    range: log g_bar -12.08..-8.18; log delta_bar -9.06..-5.52; log delta_obs -8.35..-5.28
+M2 (132 galaxies with >= 5 points): Spearman rho(E, delta_obs) along radius: median -0.900, share rho < 0: 80.3%
+M3: delta at Earth orbit: Sun 9.873e-09, Galaxy (v_esc 550 km/s, memory) 1.683e-06, sum 1.693e-06
+    galaxies with E_last > 0.5: 111 of 147; of them delta_obs+ below Sun+Galaxy: 88.3%, below Sun alone: 0.0%; median delta_obs+ at the edge 3.53e-07
+verdict: form (P, lag) not decided; form (N, field) M1 passes (rms_g 0.133)

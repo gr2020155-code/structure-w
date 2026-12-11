@@ -1,0 +1,3 @@
+delta_obs >= 1.69e-06 (Earth orbit): 445 points; median E +0.150 dex (x1.411), quartiles +0.038..+0.257
+delta_bar >= 1.69e-06 (Earth orbit): 65 points; median E +0.013 dex (x1.030), quartiles -0.004..+0.062
+Solar System: extra pull at planets <~1e-13 m/s^2 at a_N ~ 6.6e-5 (Saturn): relative < ~1.5e-9, E < ~7e-10 dex (memory, to verify)
