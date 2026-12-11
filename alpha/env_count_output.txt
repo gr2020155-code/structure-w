@@ -1,0 +1,25 @@
+selection: 147 galaxies; in Table 3: 90; Table 3 not in selection: 19
+subsample: 1345 points, 90 galaxies; baseline (no external count): n_min = 6.112, chi2_nu = 19.64, Delta(2pi) = 2.1
+  env E max: median external count 8.67e-12 m/s^2; Delta6 =    -78.8, Delta2pi =     -4.1; n_min = 4.696 (Delta   -243.2)
+  env E mid: median external count 5.09e-12 m/s^2; Delta6 =   -109.3, Delta2pi =    -66.0; n_min = 5.194 (Delta   -168.4)
+  env E no : median external count 2.98e-12 m/s^2; Delta6 =    -90.8, Delta2pi =    -62.8; n_min = 5.534 (Delta   -110.2)
+  env N max: median external count 6.09e-13 m/s^2; Delta6 =    -28.2, Delta2pi =    -21.1; n_min = 5.978 (Delta    -28.5)
+  env N mid: median external count 2.13e-13 m/s^2; Delta6 =    -10.0, Delta2pi =     -6.7; n_min = 6.064 (Delta    -10.1)
+  env N no : median external count 7.38e-14 m/s^2; Delta6 =     -3.0, Delta2pi =     -1.1; n_min = 6.095 (Delta     -3.6)
+uniform external count at n = 6 on this subsample:
+  uniform 1e-12: Delta6 =    -39.9
+  uniform 2e-12: Delta6 =    -70.1
+  uniform 3e-12: Delta6 =    -91.6
+  uniform 5e-12: Delta6 =   -111.9
+  uniform 1e-11: Delta6 =    -49.8
+  uniform 2e-11: Delta6 =    520.0
+does the per-galaxy order carry information? env (E) vs uniform with the same median, n = 6:
+  E max: env - uniform(median 8.67e-12) = +3.8 -> not distinguished
+  E mid: env - uniform(median 5.09e-12) = +2.9 -> not distinguished
+  E no : env - uniform(median 2.98e-12) = +0.5 -> not distinguished
+scale test, E mid times s at n = 6:
+  s =  0.1: Delta6 =    -21.3
+  s =  0.3: Delta6 =    -57.2
+  s =  1.0: Delta6 =   -109.3
+  s =  3.0: Delta6 =    202.9
+  s = 10.0: Delta6 =   3596.3
