@@ -1,6 +1,6 @@
 # Structure W: what can be tested
 
-26 November 2026, updated 28 November 2026 · Theory: Hrachya Danielyan
+26 November 2026, updated 14 December 2026 · Theory: Hrachya Danielyan
 
 Record IDs (V-, R-, D-, A-) refer to `system/matrix.json`, where they are written in Cyrillic: В, Р, Д, А.
 
@@ -59,7 +59,7 @@ Details and statuses: [`particles_chain.md`](particles_chain.md), [`hadrons_chai
 | Claim | Structure W | Data today | Record |
 | --- | --- | --- | --- |
 | p̄ n at rest, mean number of charged pions (made before the data) | 3.22 | 3.156 (+2 %) | V-414 |
-| Glueballs | none as heavy hadrons | none firmly established | V-416 |
+| Glueballs | none as heavy hadrons (a prediction since 14.12, see below) | X(2370) read as glueball-dominated by BESIII (2026), disputed | V-416, V-595 |
 | Direct detection of dark-matter particles | none: these are pre-material links, not particles | none found | V-416, V-391 |
 | Fourth (sterile) neutrino | none; flavour shares sum to exactly 100 % | hints not confirmed | V-418 |
 | Neutrino mass ordering | normal | normal favoured at 2–3σ; JUNO and DUNE will decide | V-418 |
@@ -99,6 +99,22 @@ Details: [`alpha_chain.md`](alpha_chain.md) (section "Discreteness at the step")
 
 Not described yet: the Lamb shift, the residual 3·10⁻⁵ in the hyperfine ratio, the exceptions to the filling order (Cr, Cu, Pd), atoms with two or more outer electrons, and the place Ce³⁺ 6p.
 
+## New since 10 December (glueballs, galaxies, black holes)
+
+**The second prediction made before new data (A-185, V-595, 14 December 2026): there are no glueballs.** In W the analogue of the gluon is a transfer of an axis between parts. A transfer exists only next to a part, and parts exist only inside a whole (V-416, V-594). So a particle made of transfers alone cannot exist, and every state announced as a glueball will turn out to be a state of parts. Official theory expects glueballs (lattice estimates: the lightest 0⁺⁺ near 1.7 GeV, 0⁻⁺ near 2.4–2.6 GeV). The prediction was written down together with the results that would refute it, before any new data:
+
+| Consequence | Structure W expects | Refuted if | Data today |
+| --- | --- | --- | --- |
+| P1 (main) | no state is firmly established as a particle of gluons alone | an established state in excess of the count of parts (two isoscalars per isovector level, established states only), not within 60 MeV below the threshold of a hadron pair with the same J^PC, confirmed by several independent analyses | BESIII (2026) reads X(2370) as glueball-dominated; a reanalysis (Peng, Liu, 2026) disputes it |
+| P2 (X(2370)) | a rise above phase space right at threshold in J/ψ → γ Σ Σ̄ (X(2370) lies 1.7 MeV below the Σ⁺Σ̄⁻ threshold) | no rise at threshold with BESIII statistics (10 billion J/ψ) | never measured: PDG 2026 has neither a value nor a limit |
+| P3 (near 1.4 GeV) | η(1405) and η(1475) are one state, or one of them is not a separate particle | they are firmly separated as two states with the same J^PC | an old dispute |
+
+A failed P2 or P3 hits the reading of one state; a failed P1 hits the prediction itself. The count of 0⁻⁺ states (R-237; rules committed before the numbers were collected) finds no excess among established states except the disputed place near 1.4 GeV; with all claimed states the excess is +4…+6, almost all at 2.0–2.6 GeV, where isovectors were hardly searched. Not decisive either way (V-593). What W shares with Yang–Mills theory is not affected: no free gluons or quarks, and the coupling between parts weakens as 1/ln at short distances (V-343, V-355, V-594). Next: the same count for 0⁺⁺ (f₀(1370), f₀(1500), f₀(1710)), with the rules committed first.
+
+**Galaxy rotation without dark matter (V-543 … V-577; in the matrix only, not translated).** A weak-field law derived as the transfer of the lag on a non-zero background, a·(1 − e^(−a/a₀)) = a_N with visible matter only (V-547), passes the SPARC rotation curves and the Solar System; the factor a*/a₀ ≈ 6.0 is taken from the data, not derived (V-549). It was then tested, each time with rules committed before the count, on galaxy clusters (X-COP), dwarf satellites (Local Volume Database), wide binaries near the Sun (Gaia, El-Badry et al. 2021), globular clusters and the faintest dwarfs. Six contradictions are open: which external field enters the count (X-17 … X-20); the faintest dwarfs move faster than the law allows (X-21); the scale a₀ grows with the density of the disc instead of falling, as saturation (A-166) requires (X-22). Clusters still need pre-material links (V-558).
+
+**Black holes (A-173 … A-179, V-578 … V-587): positions of the author, no new numbers.** Exchange needs a path "there" and a path "back"; in a black hole there is only "there", so inside there is no exchange, space or time, and the mass sits at the horizon. The throat is the last layer where the tick still runs, and the W formula itself singles it out: there is no layer below e·GM/c² (V-580).
+
 ## Weak points
 
 The α result rests on three unverified links; each could shift it by a few tenths.
@@ -118,3 +134,6 @@ Particle masses in all calculations are measured, not derived (A-14). The rules 
 - [PDG 2026, Ω⁻](https://pdglive.lbl.gov/Particle.action?node=S024) · [PDG 2026, Δ(1232)](https://pdglive.lbl.gov/Particle.action?node=B033)
 - [LHCb, Ξcc⁺⁺ lifetime, PRL 121, 052002 (2018)](https://arxiv.org/abs/1806.02744)
 - [Alves et al., running electroweak couplings, JHEP 02 (2015) 007](https://arxiv.org/abs/1410.6810)
+- [BESIII, X(2370) as a pseudoscalar glueball candidate, arXiv:2607.20366 (2026)](https://arxiv.org/abs/2607.20366)
+- [Peng, Liu, reanalysis of X(2370), arXiv:2611.24372 (2026)](https://arxiv.org/abs/2611.24372)
+- [PDG 2026, J/ψ(1S) decays](https://pdglive.lbl.gov/Particle.action?node=M070)
