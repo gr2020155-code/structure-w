@@ -1,0 +1,27 @@
+{
+ "about": "Состояния 0-+ (и совместимые) 1,2-2,6 ГэВ, PDG 2026 (pdgLive и pdgapi.lbl.gov: /summaries, /listings), прочитано 14.12.2026. Содержимое PDG — CC BY 4.0. set: R1 — сводная таблица (установленные, знак •); R2 — + неустановленные и Further States с 0-+; R3 — + состояния, у которых известные квантовые числа совместимы с 0-+ (не все неизвестны). mass — среднее PDG или первое измерение в списке (Further States).",
+ "states": [
+  {"name": "η(1295)", "I": 0, "set": "R1", "mass": 1294, "src": "M037, OUR AVERAGE"},
+  {"name": "π(1300)", "I": 1, "set": "R1", "mass": 1300, "src": "M058, OUR AVERAGE (±100)"},
+  {"name": "η(1405)", "I": 0, "set": "R1", "mass": 1408.0, "src": "M027, OUR AVERAGE"},
+  {"name": "η(1475)", "I": 0, "set": "R1", "mass": 1476, "src": "M175, OUR AVERAGE"},
+  {"name": "π(1800)", "I": 1, "set": "R1", "mass": 1810, "src": "M075, OUR AVERAGE"},
+  {"name": "η(1760)", "I": 0, "set": "R2", "mass": 1751, "src": "M114, OUR AVERAGE"},
+  {"name": "X(1835)", "I": 0, "set": "R2", "mass": 1834.0, "src": "M085, OUR AVERAGE"},
+  {"name": "η(2225)", "I": 0, "set": "R2", "mass": 2221, "src": "M115, OUR AVERAGE"},
+  {"name": "η(2370)", "I": 0, "set": "R2", "mass": 2377, "src": "M247 (было X(2370)), OUR AVERAGE"},
+  {"name": "η(2010)", "I": 0, "set": "R2", "mass": 2010, "src": "M300J5, Further States, первое измерение (ANISOVICH 2000J)"},
+  {"name": "π(2070)", "I": 1, "set": "R2", "mass": 2070, "src": "M300J91, Further States, первое измерение (ANISOVICH 2001F)"},
+  {"name": "η(2100)", "I": 0, "set": "R2", "mass": 2050, "src": "M300J48, Further States, первое измерение (ABLIKIM 2016N)"},
+  {"name": "η(2190)", "I": 0, "set": "R2", "mass": 2190, "src": "M300J13, Further States, первое измерение (BUGG 1999)"},
+  {"name": "η(2320)", "I": 0, "set": "R2", "mass": 2320, "src": "M300J18, Further States, первое измерение (ANISOVICH 2000M)"},
+  {"name": "π(2360)", "I": 1, "set": "R2", "mass": 2360, "src": "M300J90, Further States, первое измерение (ANISOVICH 2001F)"},
+  {"name": "X(1775)", "I": 1, "set": "R3", "mass": 1763, "src": "M300J60, 1-(?-+), первое измерение (CONDO 1991)"},
+  {"name": "X(2000)", "I": 1, "set": "R3", "mass": 1964, "src": "M300K01, 1-(??+), первое измерение (ARMSTRONG 1993D)"},
+  {"name": "X(1730)", "I": 0, "set": "R3", "mass": 1731, "src": "M300K06, ??(??+), первое измерение (VLADIMIRSKY 2007); I не указан, взят как изоскаляр; распад K_S K_S"},
+  {"name": "X(2100)", "I": 0, "set": "R3", "mass": 2100, "src": "M300J49, ??(0??), первое измерение (ALDE 1986D); I не указан, взят как изоскаляр"},
+  {"name": "X(2120)", "I": 0, "set": "R3", "mass": 2122.4, "src": "M300A07, ??(0??), первое измерение (ABLIKIM 2011C); I не указан, взят как изоскаляр"}
+ ],
+ "baryons_MeV": {"p": 938.272, "n": 939.565, "Λ": 1115.683, "Σ+": 1189.37, "Σ0": 1192.642, "Σ-": 1197.449, "Ξ0": 1314.86, "Ξ-": 1321.71},
+ "baryons_note": "Λ, Σ, Ξ — pdgapi /summaries S018-S023 (OUR FIT); p, n — CODATA (по памяти), API значения p не дал."
+}
