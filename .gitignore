@@ -1,2 +1,8 @@
 __pycache__/
 *.pyc
+
+# third-party data without a redistribution license
+alpha/xcop_data/**/*.fits
+alpha/chae_data/*.csv
+alpha/chae_data/*.tex
+alpha/chae_data/*.tar.gz
