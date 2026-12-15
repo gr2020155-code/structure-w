@@ -1,6 +1,8 @@
 # Structure W
 
-An attempt to derive the fine-structure constant α, its link to the gravitational constant G, the pattern of particle charges, the structure of atoms and cosmology from a small set of postulates about space. Only these postulates and experimental data are used; ready-made postulates of standard physics are not.
+Structure W is a paradigm for science as a whole, not a "theory of everything". Its basis is non-contradiction as the one algorithm: while the whole stays self-consistent, a system has exactly one non-contradictory path (A-42). Systems differ by their degree of contradiction: from social and economic systems, which are contradictory, to the universe, a system with zero contradictions. Everything else follows from a small set of the author's postulates about space, written down in the matrix ([`system/matrix.json`](system/matrix.json)).
+
+Physics is the strictest test of the paradigm: there numbers either agree with measurement or they do not. So far the postulates give, with only measured data as the check: the fine-structure constant α and its link to gravity G, the charges and "colours" of quarks, the structure of atoms, and cosmology without expansion. Two predictions were published before the data (V-414, V-595). Agreements found with the answer known have the status of candidates, and open contradictions are listed, not hidden (see "Honest status"). Ready-made postulates of standard physics are not used. The matrix so far covers physics; other fields are not written up yet.
 
 **Author of the postulates:** Hrachya Danielyan
 **Calculations and checks:** done with Claude (Anthropic) under the author's rules.
@@ -11,7 +13,7 @@ An attempt to derive the fine-structure constant α, its link to the gravitation
 
 *Русская версия: [README_ru.md](README_ru.md).*
 
-## Main result
+## Main result in physics: α
 
 | Quantity | Structure W | Measured |
 |---|---|---|
@@ -23,7 +25,7 @@ An attempt to derive the fine-structure constant α, its link to the gravitation
 
 **Caveat (4–5 December, V-490, V-498).** This value holds only under one reading: near the step of space, the screening is summed as a continuous logarithm. Space in W is discrete. When the screening is counted by points on the same arrangement where q₀ was counted, the chain gives 137.67 (+4.9σ), so the result is not yet self-consistent in discrete space. See the section "Discreteness at the step" in [`docs/alpha_chain.md`](docs/alpha_chain.md).
 
-There are no fitted parameters. One choice, which of three readings of the coupling enters the excess of hadron production, was made by the data; the rest of that step follows from the postulates, so by the author's rule it is not a fit (V-355). Below 40 GeV the hadronic part is taken from measured e⁺e⁻ → hadrons data (V-337, V-338). Only measured data are used as a check; the earlier result 136.86 relied on the QED value 1/α(M_Z) = 128.9 and is superseded. The chain is translated record by record in [`docs/alpha_chain.md`](docs/alpha_chain.md).
+In the α chain there are no fitted parameters. One choice, which of three readings of the coupling enters the excess of hadron production, was made by the data; the rest of that step follows from the postulates, so by the author's rule it is not a fit (V-355). Below 40 GeV the hadronic part is taken from measured e⁺e⁻ → hadrons data (V-337, V-338). Only measured data are used as a check; the earlier result 136.86 relied on the QED value 1/α(M_Z) = 128.9 and is superseded. The chain is translated record by record in [`docs/alpha_chain.md`](docs/alpha_chain.md).
 
 ## α and G: one coupling
 
